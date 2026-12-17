@@ -61,10 +61,13 @@ section{padding:96px 0}
 .about .big em{font-style:normal;color:var(--burgundy);font-weight:700}
 .about .side p{color:var(--muted);font-size:17px;line-height:1.85}
 .about .side p+p{margin-top:16px}
-.meaning{margin-top:28px;padding:22px 24px;border-radius:14px;background:var(--lilac-soft)}
-.meaning b{color:var(--burgundy);font-size:18px}
-.meaning p{color:var(--ink)!important;margin-top:6px!important;font-size:16px!important}
 @media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:32px}}
+.name-band{position:relative;overflow:hidden;background:var(--burgundy);color:var(--cream);padding:104px 0}
+.nb{position:relative;z-index:2}
+.nb-text{max-width:620px;font-size:clamp(26px,3.6vw,40px);line-height:1.6;font-weight:700}
+.nb-text span{color:var(--lilac)}
+.nb-mtn{position:absolute;left:0;bottom:0;width:min(640px,70%);height:auto;z-index:1}
+@media(max-width:820px){.name-band{padding:72px 0 200px}.nb-mtn{width:100%}}
 .services{background:var(--sand)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .card{background:var(--cream);border-radius:14px;padding:28px 24px 30px;border:1px solid var(--line);transition:border-color .2s,transform .2s}
@@ -72,6 +75,9 @@ section{padding:96px 0}
 .card .n{font-family:var(--en);font-weight:600;font-size:14px;color:var(--burgundy);letter-spacing:.1em}
 .card h3{font-size:20px;line-height:32px;font-weight:600;margin:18px 0 8px}
 .card p{font-size:15px;line-height:26px;color:var(--muted)}
+.card{font:inherit;text-align:right;cursor:pointer;color:inherit;width:100%;display:block}
+.card .more{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--burgundy)}
+.card.feature .more{color:var(--lilac)}
 .card.feature{background:var(--burgundy);border-color:var(--burgundy)}
 .card.feature .n{color:var(--lilac)}
 .card.feature h3{color:var(--cream)}
@@ -102,6 +108,31 @@ section{padding:96px 0}
 footer{background:var(--burgundy);padding:44px 0 48px}
 .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;color:var(--cream);font-size:14px}
 .foot .en{direction:ltr}
+.fl{display:inline-flex;align-items:center;gap:14px}
+.ig{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(251,246,236,.4);color:var(--cream);transition:background .2s}
+.ig:hover{background:var(--burgundy-deep)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.grid .card:nth-child(2),.steps .step:nth-child(2){transition-delay:.08s}
+.grid .card:nth-child(3),.steps .step:nth-child(3){transition-delay:.16s}
+.grid .card:nth-child(4),.steps .step:nth-child(4){transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+.modal{position:fixed;inset:0;z-index:50;background:rgba(42,18,25,.55);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .25s}
+.modal.on{opacity:1}
+.modal[hidden]{display:none}
+.sheet{position:relative;background:var(--cream);border-radius:28px;padding:40px 30px 32px;width:100%;max-width:460px;transform:translateY(16px);transition:transform .3s ease}
+.modal.on .sheet{transform:none}
+.sheet h3{font-size:30px;line-height:1.3;font-weight:700;color:var(--burgundy);margin:8px 0 6px}
+.sheet .sub{color:var(--muted);margin-bottom:20px}
+.sheet .x{position:absolute;top:14px;left:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--cream);font-size:24px;line-height:1;color:var(--ink);cursor:pointer}
+.opt{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;margin-top:10px;color:var(--burgundy);transition:border-color .2s,background .2s}
+.opt:hover{border-color:var(--burgundy);background:var(--lilac-soft)}
+.opt b{display:block;color:var(--ink);font-weight:600;line-height:1.4}
+.opt small{display:block;color:var(--muted);font-size:14px;text-align:right}
+#ms-b{list-style:none;margin-top:16px}
+#ms-b li{position:relative;padding:12px 26px 12px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+#ms-b li::before{content:"";position:absolute;right:4px;top:22px;width:8px;height:8px;border-radius:50%;background:var(--lilac)}
+@media(max-width:560px){.modal{align-items:flex-end;padding:0}.sheet{border-radius:28px 28px 0 0;max-width:none;padding-bottom:40px}}
 </style>
 </head>
 <body>
@@ -114,7 +145,7 @@ footer{background:var(--burgundy);padding:44px 0 48px}
 <a href="#services">خدماتنا</a>
 <a href="#process">منهجيتنا</a>
 </nav>
-<a href="#contact" class="btn">تواصل معنا</a>
+<a href="#contact" class="btn" data-open="contact">تواصل معنا</a>
 </div>
 </header>
 <main>
@@ -124,7 +155,7 @@ footer{background:var(--burgundy);padding:44px 0 48px}
 <h1>تسويقٌ مدروس،<br>بأساسٍ متين.</h1>
 <p>متن وكالة تسويق سعودية تساعد العلامات التجارية على بناء حضورٍ واضح ومؤثر، من خلال استراتيجيات مدروسة ومحتوى متقن وحملات تُدار بعناية.</p>
 <div class="ctas">
-<a href="#contact" class="btn">تواصل معنا</a>
+<a href="#contact" class="btn" data-open="contact">تواصل معنا</a>
 <a href="#services" class="btn line">خدماتنا</a>
 </div>
 </div>
@@ -149,23 +180,32 @@ footer{background:var(--burgundy);padding:44px 0 48px}
 <div class="side">
 <p>نعمل مع المشاريع والعلامات التجارية على اختلاف أحجامها، ونرافقها من التخطيط إلى التنفيذ والقياس، بأسلوبٍ يجمع بين الإبداع والوضوح والالتزام.</p>
 <p>نحرص على الشفافية في كل مرحلة، ونضع مع عملائنا أهدافًا واقعية نعمل عليها معًا، ونطوّر الأداء باستمرار في ضوء النتائج.</p>
-<div class="meaning"><b>معنى الاسم</b><p>متنُ الأرض ما صلب منها وارتفع، ومنه استلهمنا الجبل في شعارنا: أساسٌ ثابت، وتطلّعٌ دائم نحو القمة.</p></div>
 </div>
 </div>
+</section>
+<section class="name-band reveal" aria-label="معنى الاسم">
+<div class="wrap nb">
+<p class="nb-text"><span>متنُ الأرض</span> ما صلب منها وارتفع.<br>ومنه استلهمنا الجبل في شعارنا: <span>أساسٌ ثابت</span>، وتطلّعٌ دائم نحو <span>القمة</span>.</p>
+</div>
+<svg class="nb-mtn" viewBox="0 0 640 360" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+<path d="M0 360C70 330 120 250 190 200S300 60 360 40s110 90 170 170 80 110 110 150z" fill="#b9a3d0" opacity=".35"/>
+<path d="M110 360C170 320 220 230 290 170S380 70 430 80s90 100 140 170 50 80 70 110z" fill="#b9a3d0"/>
+<path d="M220 360C270 330 310 270 360 220s90-70 130-40 70 80 100 120 40 40 50 60z" fill="#4a0c1d"/>
+</svg>
 </section>
 <section class="services" id="services">
 <div class="wrap">
 <span class="label">SERVICES</span>
 <div class="head"><h2>حلول تسويقية متكاملة</h2><p>نصمّم لكل علامة ما يناسب أهدافها ومرحلتها، بعيدًا عن الحلول الجاهزة.</p></div>
 <div class="grid">
-<div class="card feature"><span class="n">01</span><h3>الاستراتيجية التسويقية</h3><p>تحليل السوق والجمهور، وبناء خطة واضحة بقنوات وميزانية مدروسة.</p></div>
-<div class="card"><span class="n">02</span><h3>إدارة منصات التواصل</h3><p>تخطيط المحتوى ونشره، وإدارة التفاعل والمتابعة المستمرة.</p></div>
-<div class="card"><span class="n">03</span><h3>الحملات الإعلانية</h3><p>إعداد الحملات الممولة وإدارتها وتحسينها على المنصات المختلفة.</p></div>
-<div class="card"><span class="n">04</span><h3>صناعة المحتوى والتصوير</h3><p>تصوير احترافي ومحتوى مرئي ومكتوب يعكس هوية العلامة.</p></div>
-<div class="card"><span class="n">05</span><h3>الهوية البصرية</h3><p>تصميم الشعار والألوان والخطوط، ودليل هوية متكامل.</p></div>
-<div class="card"><span class="n">06</span><h3>المتاجر الإلكترونية</h3><p>تجهيز المتاجر وإدارتها، وتحسين تجربة العميل فيها.</p></div>
-<div class="card"><span class="n">07</span><h3>إدارة السمعة الرقمية</h3><p>متابعة التقييمات والتعليقات، والرد عليها بما يعزّز الثقة.</p></div>
-<div class="card"><span class="n">08</span><h3>التقارير وتحليل الأداء</h3><p>تقارير دورية واضحة، مع توصيات للمرحلة القادمة.</p></div>
+<button type="button" class="card feature" data-svc="01"><span class="n">01</span><h3>الاستراتيجية التسويقية</h3><p>تحليل السوق والجمهور، وبناء خطة واضحة بقنوات وميزانية مدروسة.</p><span class="more">التفاصيل ←</span></button>
+<button type="button" class="card" data-svc="02"><span class="n">02</span><h3>إدارة منصات التواصل</h3><p>تخطيط المحتوى ونشره، وإدارة التفاعل والمتابعة المستمرة.</p><span class="more">التفاصيل ←</span></button>
+<button type="button" class="card" data-svc="03"><span class="n">03</span><h3>الحملات الإعلانية</h3><p>إعداد الحملات الممولة وإدارتها وتحسينها على المنصات المختلفة.</p><span class="more">التفاصيل ←</span></button>
+<button type="button" class="card" data-svc="04"><span class="n">04</span><h3>صناعة المحتوى والتصوير</h3><p>تصوير احترافي ومحتوى مرئي ومكتوب يعكس هوية العلامة.</p><span class="more">التفاصيل ←</span></button>
+<button type="button" class="card" data-svc="05"><span class="n">05</span><h3>الهوية البصرية</h3><p>تصميم الشعار والألوان والخطوط، ودليل هوية متكامل.</p><span class="more">التفاصيل ←</span></button>
+<button type="button" class="card" data-svc="06"><span class="n">06</span><h3>المتاجر الإلكترونية</h3><p>تجهيز المتاجر وإدارتها، وتحسين تجربة العميل فيها.</p><span class="more">التفاصيل ←</span></button>
+<button type="button" class="card" data-svc="07"><span class="n">07</span><h3>إدارة السمعة الرقمية</h3><p>متابعة التقييمات والتعليقات، والرد عليها بما يعزّز الثقة.</p><span class="more">التفاصيل ←</span></button>
+<button type="button" class="card" data-svc="08"><span class="n">08</span><h3>التقارير وتحليل الأداء</h3><p>تقارير دورية واضحة، مع توصيات للمرحلة القادمة.</p><span class="more">التفاصيل ←</span></button>
 </div>
 </div>
 </section>
@@ -203,6 +243,7 @@ footer{background:var(--burgundy);padding:44px 0 48px}
 <div class="act">
 <a href="mailto:info@matn.agency?subject=%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D9%85%D8%AA%D9%86" class="btn">راسلنا</a>
 <a href="https://wa.me/966539006057" class="btn line" target="_blank" rel="noopener">واتساب <span class="en" dir="ltr">+966 53 900 6057</span></a>
+<a href="https://instagram.com/matn.agency" class="btn line" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span class="en" dir="ltr">@MATN.Agency</span></a>
 <a href="mailto:info@matn.agency" class="mail">info@matn.agency</a>
 </div>
 </div>
@@ -212,8 +253,44 @@ footer{background:var(--burgundy);padding:44px 0 48px}
 <footer>
 <div class="wrap foot">
 <a href="#" class="logo" aria-label="متن" style="--lg1:#fbf6ec"><svg role="img" aria-label="متن"><use href="#matn-logo"/></svg></a>
-<span>© 2026 متن · <a class="en" href="mailto:info@matn.agency">info@matn.agency</a></span>
+<span class="fl"><a class="ig" href="https://instagram.com/matn.agency" target="_blank" rel="noopener" aria-label="إنستغرام متن"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>© 2026 متن · <a class="en" href="mailto:info@matn.agency">info@matn.agency</a></span>
 </div>
 </footer>
+<div class="modal" id="m-contact" role="dialog" aria-modal="true" aria-labelledby="mc-t" hidden>
+<div class="sheet">
+<button type="button" class="x" data-close aria-label="إغلاق">×</button>
+<span class="label">LET'S TALK</span>
+<h3 id="mc-t">تواصل معنا</h3>
+<p class="sub">اختر الطريقة الأنسب لك، ويسعدنا الرد عليك.</p>
+<a class="opt" href="https://wa.me/966539006057" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg><span><b>واتساب</b><small class="en" dir="ltr">+966 53 900 6057</small></span></a>
+<a class="opt" href="https://instagram.com/matn.agency" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span><b>إنستغرام</b><small class="en" dir="ltr">@MATN.Agency</small></span></a>
+<a class="opt" href="mailto:info@matn.agency"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><span><b>البريد الإلكتروني</b><small class="en" dir="ltr">info@matn.agency</small></span></a>
+</div>
+</div>
+<div class="modal" id="m-svc" role="dialog" aria-modal="true" aria-labelledby="ms-t" hidden>
+<div class="sheet">
+<button type="button" class="x" data-close aria-label="إغلاق">×</button>
+<span class="label" id="ms-n"></span>
+<h3 id="ms-t"></h3>
+<ul id="ms-b"></ul>
+<a href="#contact" class="btn" data-open="contact" style="margin-top:22px;width:100%">اطلب هذه الخدمة</a>
+</div>
+</div>
+<script>
+(function(){
+var S={"01":{"t":"الاستراتيجية التسويقية","b":["دراسة السوق والمنافسين وتحليل الجمهور المستهدف.","تحديد الأهداف والرسائل الأساسية للعلامة.","اختيار القنوات المناسبة وتوزيع الميزانية.","خطة تنفيذية واضحة بجدول زمني."]},"02":{"t":"إدارة منصات التواصل","b":["خطة محتوى شهرية متوافقة مع هوية العلامة.","جدولة النشر وإدارة الحسابات يوميًا.","الرد على الرسائل والتعليقات ومتابعة التفاعل.","تقرير شهري بأداء المنصات."]},"03":{"t":"الحملات الإعلانية","b":["إعداد الحملات على سناب شات وتيك توك وميتا وقوقل.","استهداف دقيق للجمهور المناسب.","متابعة يومية وتحسين مستمر للأداء.","تقارير توضح النتائج وكفاءة الإنفاق."]},"04":{"t":"صناعة المحتوى والتصوير","b":["تصوير احترافي للمنتجات والمكان.","فيديوهات قصيرة مناسبة للمنصات.","كتابة محتوى إبداعي يعكس شخصية العلامة.","تصاميم متسقة مع الهوية البصرية."]},"05":{"t":"الهوية البصرية","b":["تصميم الشعار ونسخه المختلفة.","اختيار الألوان والخطوط المناسبة.","دليل هوية متكامل لاستخدام العلامة.","تطبيقات الهوية على المطبوعات والمنصات."]},"06":{"t":"المتاجر الإلكترونية","b":["تجهيز المتجر على سلة أو زد.","تنظيم المنتجات وصفحاتها بشكل احترافي.","تحسين تجربة العميل ورحلة الشراء.","ربط المتجر بالحملات وأدوات القياس."]},"07":{"t":"إدارة السمعة الرقمية","b":["متابعة التقييمات على قوقل والمنصات.","الرد الاحترافي على التقييمات والتعليقات.","تعزيز حضور العلامة في نتائج البحث المحلية.","رصد آراء العملاء وتحويلها إلى توصيات."]},"08":{"t":"التقارير وتحليل الأداء","b":["تقارير دورية بلغة واضحة.","قراءة الأرقام وربطها بالأهداف.","مقارنة الأداء بين الفترات.","توصيات عملية للمرحلة القادمة."]}};
+var last=null;
+function open(id){var m=document.getElementById(id);document.querySelectorAll('.modal').forEach(function(x){x.hidden=true;x.classList.remove('on')});m.hidden=false;requestAnimationFrame(function(){m.classList.add('on')});document.body.style.overflow='hidden';var x=m.querySelector('.x');if(x)x.focus();}
+function close(){document.querySelectorAll('.modal').forEach(function(x){x.classList.remove('on');x.hidden=true});document.body.style.overflow='';if(last)last.focus();}
+document.addEventListener('click',function(e){
+var o=e.target.closest('[data-open]');if(o){e.preventDefault();last=o;open('m-'+o.getAttribute('data-open'));return;}
+var c=e.target.closest('[data-svc]');if(c){last=c;var k=c.getAttribute('data-svc'),d=S[k];document.getElementById('ms-n').textContent='SERVICE '+k;document.getElementById('ms-t').textContent=d.t;var ul=document.getElementById('ms-b');ul.innerHTML='';d.b.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li)});open('m-svc');return;}
+if(e.target.closest('[data-close]')||e.target.classList.contains('modal'))close();
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12}):null;
+document.querySelectorAll('.reveal,.card,.step,.why>div,.head').forEach(function(el){el.classList.add('reveal');if(io)io.observe(el);else el.classList.add('in');});
+})();
+</script>
 </body>
 </html>
