@@ -4,189 +4,216 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>متن | وكالة تسويق</title>
-<meta name="description" content="متن وكالة تسويق سعودية، هدفنا الأول رفع مبيعات عملائنا: إدارة حسابات، إعلانات ممولة، محتوى، هوية بصرية ومتاجر إلكترونية.">
+<meta name="description" content="متن وكالة تسويق سعودية تقدّم حلولًا تسويقية متكاملة: الاستراتيجية، والمحتوى، والحملات الإعلانية، والهوية البصرية، والمتاجر الإلكترونية.">
+<meta name="theme-color" content="#74152f">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700;800&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
---burgundy:#6B1E3A;
---burgundy-dark:#4A1328;
---cream:#F7F1E8;
---lilac:#C9B6E4;
---lilac-soft:#EDE5F6;
---ink:#2A1A22;
---muted:#6E5D66;
+--burgundy:#74152f;--burgundy-deep:#4a0c1d;--lilac:#b9a3d0;--lilac-soft:#eee7f5;
+--cream:#fbf6ec;--sand:#f2e8d8;--ink:#2a1219;--muted:#6b565c;--line:#e3d6c4;
+--ar:"IBM Plex Sans Arabic","Montserrat",Tahoma,sans-serif;
+--en:"Montserrat","IBM Plex Sans Arabic",Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Alexandria',sans-serif;background:var(--cream);color:var(--ink);line-height:1.8}
+body{font-family:var(--ar);background:var(--cream);color:var(--ink);font-size:16px;line-height:28px;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;z-index:10;background:rgba(247,241,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(107,30,58,.08)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
-.brand{display:flex;align-items:center;gap:10px}
-.brand svg{width:38px;height:38px}
-.brand b{font-size:26px;font-weight:800;color:var(--burgundy)}
-.brand small{display:block;font-family:'Manrope',sans-serif;font-size:10px;letter-spacing:2px;color:var(--muted);margin-top:-6px}
-.links{display:flex;gap:26px;font-size:15px;font-weight:500}
+.en{font-family:var(--en)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.label{font-family:var(--en);font-size:13px;line-height:20px;font-weight:600;letter-spacing:.2em;color:var(--burgundy);display:block;direction:ltr;text-align:right}
+header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:160px;height:38px;display:block}
+footer .logo svg{width:200px;height:47px}
+.links{display:flex;gap:28px;font-size:15px;font-weight:500}
+.links a{color:var(--muted)}
 .links a:hover{color:var(--burgundy)}
-.btn{display:inline-block;background:var(--burgundy);color:var(--cream);padding:12px 26px;border-radius:40px;font-weight:500;font-size:15px;transition:.2s}
-.btn:hover{background:var(--burgundy-dark)}
-.btn.ghost{background:transparent;color:var(--burgundy);border:1.5px solid var(--burgundy)}
-.btn.ghost:hover{background:var(--burgundy);color:var(--cream)}
-@media(max-width:760px){.links{display:none}.nav .btn{padding:9px 18px;font-size:14px}}
-.hero{padding:90px 0 80px;position:relative;overflow:hidden}
-.hero .tag{display:inline-block;background:var(--lilac-soft);color:var(--burgundy);padding:6px 16px;border-radius:30px;font-size:14px;font-weight:500;margin-bottom:22px}
-.hero h1{font-size:clamp(36px,6vw,64px);font-weight:800;line-height:1.35;color:var(--burgundy);max-width:760px}
-.hero h1 span{color:var(--ink)}
-.hero p{font-size:clamp(16px,2vw,19px);color:var(--muted);max-width:600px;margin:22px 0 34px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero .mountain{position:absolute;left:-40px;bottom:-20px;width:420px;opacity:.9;z-index:-1}
-@media(max-width:760px){.hero{padding:60px 0}.hero .mountain{width:260px;left:-60px;opacity:.35}}
-section{padding:80px 0}
-.head{margin-bottom:42px}
-.head small{color:var(--burgundy);font-weight:700;font-size:14px}
-.head h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-top:6px}
-.about{background:var(--burgundy);color:var(--cream)}
-.about .head small{color:var(--lilac)}
-.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
-.about p{font-size:18px;opacity:.92}
-.about p + p{margin-top:16px}
-.pillars{display:grid;gap:14px}
-.pillar{background:rgba(247,241,232,.08);border:1px solid rgba(201,182,228,.25);border-radius:18px;padding:20px 22px}
-.pillar b{display:block;font-size:18px;color:var(--lilac)}
-.pillar span{font-size:15px;opacity:.85}
-@media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:30px}}
-.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border-radius:20px;padding:28px 24px;border:1px solid rgba(107,30,58,.08);transition:.25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(107,30,58,.1)}
-.card .ic{width:48px;height:48px;border-radius:14px;background:var(--lilac-soft);display:grid;place-items:center;margin-bottom:16px}
-.card .ic svg{width:24px;height:24px;stroke:var(--burgundy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font-size:18px;font-weight:700;margin-bottom:6px}
-.card p{font-size:15px;color:var(--muted)}
-.work{background:var(--lilac-soft)}
-.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.client{background:var(--cream);border-radius:22px;padding:32px;position:relative;overflow:hidden}
-.client .label{font-size:13px;color:var(--burgundy);font-weight:700}
-.client h3{font-size:26px;font-weight:800;margin:6px 0 10px}
-.client p{color:var(--muted);font-size:15px}
-.client .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.client .chips span{background:#fff;border-radius:20px;padding:4px 14px;font-size:13px;color:var(--burgundy)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;counter-reset:s}
-.step{padding:24px;border-top:3px solid var(--burgundy)}
-.step::before{counter-increment:s;content:"0" counter(s);font-family:'Manrope',sans-serif;font-weight:700;font-size:30px;color:var(--lilac)}
-.step h3{font-size:18px;margin:6px 0}
-.step p{font-size:15px;color:var(--muted)}
-.contact{background:var(--burgundy);color:var(--cream);text-align:center;border-radius:32px;margin:0 22px 60px;padding:70px 26px}
-.contact h2{font-size:clamp(28px,4.5vw,44px);font-weight:800}
-.contact p{opacity:.85;margin:12px auto 30px;max-width:520px}
-.contact .btn{background:var(--cream);color:var(--burgundy)}
-.contact .btn:hover{background:var(--lilac)}
-.contact .mail{display:block;margin-top:18px;font-family:'Manrope',sans-serif;color:var(--lilac);font-size:17px}
-footer{text-align:center;padding:0 0 34px;color:var(--muted);font-size:14px}
-footer span{font-family:'Manrope',sans-serif}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:6px;background:var(--burgundy);color:var(--cream);font-weight:600;font-size:15px;transition:background .2s}
+.btn:hover{background:var(--burgundy-deep)}
+.btn.line{background:transparent;color:var(--burgundy);border:1.5px solid var(--burgundy)}
+.btn.line:hover{background:var(--burgundy);color:var(--cream)}
+.nav .btn{height:42px;padding:0 18px;font-size:14px}
+@media(max-width:820px){.links{display:none}}
+.hero{position:relative;overflow:hidden;padding:88px 0 0}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(44px,8vw,84px);line-height:1.18;font-weight:700;color:var(--burgundy);margin:18px 0 22px;letter-spacing:-.01em}
+.hero p{font-size:clamp(17px,2.2vw,20px);line-height:1.75;color:var(--muted);max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hills{display:block;width:100%;height:auto;margin-top:56px}
+@media(max-width:600px){.hero{padding-top:56px}.hills{margin-top:40px}}
+.ticker{background:var(--burgundy);color:var(--cream);overflow:hidden;white-space:nowrap;padding:18px 0}
+.ticker .row{display:inline-flex;gap:40px;animation:slide 38s linear infinite;font-size:18px;font-weight:600}
+.ticker .row span{display:inline-flex;align-items:center;gap:40px}
+.ticker .row span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--lilac)}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(50%)}}
+@media(prefers-reduced-motion:reduce){.ticker .row{animation:none}}
+section{padding:96px 0}
+@media(max-width:600px){section{padding:72px 0}}
+.head{margin-bottom:48px;max-width:640px}
+.head h2{font-size:clamp(30px,4.4vw,44px);line-height:1.3;font-weight:700;margin-top:10px}
+.head p{color:var(--muted);margin-top:14px;font-size:17px}
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+.about .big{font-size:clamp(22px,2.8vw,28px);line-height:1.7;font-weight:500;color:var(--ink)}
+.about .big em{font-style:normal;color:var(--burgundy);font-weight:700}
+.about .side p{color:var(--muted);font-size:17px;line-height:1.85}
+.about .side p+p{margin-top:16px}
+.meaning{margin-top:28px;padding:22px 24px;border-radius:14px;background:var(--lilac-soft)}
+.meaning b{color:var(--burgundy);font-size:18px}
+.meaning p{color:var(--ink)!important;margin-top:6px!important;font-size:16px!important}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:32px}}
+.services{background:var(--sand)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--cream);border-radius:14px;padding:28px 24px 30px;border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--burgundy);transform:translateY(-3px)}
+.card .n{font-family:var(--en);font-weight:600;font-size:14px;color:var(--burgundy);letter-spacing:.1em}
+.card h3{font-size:20px;line-height:32px;font-weight:600;margin:18px 0 8px}
+.card p{font-size:15px;line-height:26px;color:var(--muted)}
+.card.feature{background:var(--burgundy);border-color:var(--burgundy)}
+.card.feature .n{color:var(--lilac)}
+.card.feature h3{color:var(--cream)}
+.card.feature p{color:var(--cream);opacity:.85;font-size:16px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr;gap:12px}.card{padding:22px 22px 24px}.card h3{margin:10px 0 4px}}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.why div{padding:32px 28px 8px 0;border-left:1px solid var(--line)}
+.why div:last-child{border-left:0}
+.why div:first-child{padding-right:0}
+.why h3{font-size:22px;line-height:34px;font-weight:600;color:var(--burgundy);margin-bottom:10px}
+.why p{color:var(--muted);font-size:16px;padding-left:28px}
+@media(max-width:820px){.why{grid-template-columns:1fr}.why div{border-left:0;border-bottom:1px solid var(--line);padding:26px 0}.why p{padding-left:0}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:26px 22px}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-family:var(--en);font-weight:600;font-size:34px;line-height:1;color:var(--lilac);margin-bottom:22px}
+.step h3{font-size:20px;line-height:32px;font-weight:600;color:var(--burgundy)}
+.step p{font-size:15px;line-height:26px;color:var(--muted);margin-top:6px}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.contact{padding:0 0 88px}
+.cbox{background:var(--lilac-soft);border-radius:28px;padding:64px 48px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.cbox h2{font-size:clamp(30px,4.6vw,48px);line-height:1.3;font-weight:700;color:var(--burgundy)}
+.cbox p{color:var(--ink);margin-top:14px;font-size:17px}
+.cbox .act{display:flex;flex-direction:column;gap:14px;align-items:stretch}
+.cbox .mail{font-family:var(--en);font-weight:500;font-size:18px;color:var(--burgundy);text-align:center;direction:ltr}
+@media(max-width:820px){.cbox{grid-template-columns:1fr;padding:44px 26px;gap:28px}}
+footer{background:var(--burgundy);padding:44px 0 48px}
+.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;color:var(--cream);font-size:14px}
+.foot .en{direction:ltr}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="matn-logo" viewBox="0 0 3138 733"><path fill="var(--lg1,#74152f)" fill-rule="evenodd" d="M1559,655L1559,657L1571,678L1571,680L1581,696L1581,720L1582,721L1587,721L1588,720L1588,696L1611,656L1610,655L1604,655L1602,657L1585,688L1582,685L1568,658L1565,655ZM1396,655L1395,656L1395,720L1396,721L1401,721L1403,719L1402,683L1403,682L1403,671L1405,670L1438,718L1441,721L1447,721L1448,720L1448,656L1447,655L1441,655L1441,700L1440,701L1441,705L1439,706L1403,655ZM1445,719L1446,718L1447,719L1446,720ZM1326,655L1326,720L1327,721L1367,721L1368,720L1367,715L1335,715L1333,713L1333,692L1336,690L1338,691L1357,691L1365,689L1364,685L1358,685L1357,684L1356,685L1336,685L1333,683L1333,662L1334,661L1367,661L1368,657L1366,655ZM1181,655L1158,711L1156,721L1162,721L1164,719L1164,716L1168,706L1170,704L1200,704L1203,708L1206,719L1208,721L1213,721L1214,718L1189,655ZM1184,666L1187,668L1190,678L1192,680L1197,694L1196,698L1173,698L1172,697ZM950,655L949,656L949,720L955,721L956,719L956,671L958,670L962,674L991,717L994,720L1000,721L999,719L1000,718L1001,719L1001,655L995,655L994,656L994,690L995,691L994,693L995,694L995,705L994,706L991,705L960,659L956,655ZM953,719L954,718L955,719L954,720ZM912,655L912,720L913,721L918,721L920,719L919,718L919,655ZM840,655L839,657L840,661L858,661L860,664L859,668L860,670L860,686L859,687L860,720L861,721L866,721L867,719L866,718L866,673L867,672L867,662L868,661L886,661L887,660L887,655ZM776,655L775,656L775,720L776,721L815,721L817,719L816,715L783,715L782,714L782,692L784,690L813,690L813,685L812,684L810,685L784,685L782,683L782,662L783,661L815,661L817,658L816,655ZM705,655L704,656L704,719L706,721L711,720L711,695L718,689L743,721L751,721L751,719L746,714L744,710L724,685L724,682L749,657L749,655L741,655L714,683L712,682L711,677L711,656ZM632,655L631,656L631,719L633,721L638,720L638,697L640,694L653,694L657,698L668,719L671,721L676,720L677,719L663,696L663,693L669,690L675,684L677,679L677,670L674,663L669,658L660,655ZM639,662L640,661L659,661L664,663L668,667L670,672L668,681L663,686L658,688L640,688L638,685ZM573,655L570,660L547,720L548,721L554,721L556,719L559,708L562,704L592,704L595,709L598,719L601,721L602,720L605,721L606,719L582,657L580,655ZM577,666L580,670L582,678L587,687L587,690L589,693L588,698L566,698L564,696L572,677L573,672ZM455,655L455,720L456,721L461,721L463,718L462,717L462,696L463,695L462,686L463,685L463,672L464,671L466,673L467,677L477,696L481,701L484,709L486,711L491,711L493,710L493,708L508,681L511,673L514,670L515,671L515,720L516,721L521,721L522,720L522,656L521,655L514,655L511,658L511,660L500,679L500,681L498,683L492,697L489,700L486,698L486,696L464,655ZM253,655L252,659L253,660L253,720L254,721L264,721L265,720L265,679L267,678L273,685L295,718L298,721L310,721L311,720L311,710L310,709L310,698L311,697L310,655L298,655L298,671L297,672L298,682L297,683L297,696L296,697L294,696L266,655ZM177,655L177,665L195,665L196,666L197,721L208,721L209,720L209,667L211,665L229,665L229,656L228,655ZM124,655L102,709L99,720L100,721L110,721L112,720L115,710L118,706L143,706L146,709L151,721L163,721L163,717L156,702L154,694L152,692L152,689L150,687L150,684L146,677L146,674L143,669L139,657L137,655ZM130,671L133,673L134,678L140,692L139,696L122,696L121,695ZM3,655L3,664L2,666L3,667L3,720L4,721L14,721L12,719L13,718L16,719L15,718L15,698L16,697L15,681L17,679L19,680L19,682L24,690L28,700L33,709L36,712L45,711L60,681L63,679L64,680L63,684L64,687L63,690L64,720L65,721L75,721L76,720L76,656L75,655L61,655L42,693L40,695L37,693L18,655ZM73,719L74,718L75,719L74,720ZM1502,654L1494,656L1488,659L1481,665L1477,671L1474,681L1474,694L1476,702L1479,708L1484,714L1497,721L1512,722L1520,720L1526,717L1532,711L1536,704L1536,702L1530,701L1527,706L1520,713L1515,715L1499,715L1497,713L1493,712L1484,702L1481,693L1481,683L1485,672L1493,664L1500,661L1514,661L1523,665L1529,674L1536,674L1536,671L1532,664L1526,659L1520,656L1512,654ZM1263,654L1254,656L1241,665L1237,671L1234,681L1234,695L1239,708L1244,714L1257,721L1270,722L1271,721L1276,721L1283,718L1295,707L1299,696L1299,687L1298,686L1270,686L1269,691L1271,692L1272,691L1280,691L1281,692L1289,691L1291,693L1291,697L1288,704L1281,711L1273,715L1260,715L1251,711L1244,702L1242,697L1241,683L1244,674L1252,665L1260,661L1273,661L1283,665L1290,674L1296,674L1297,673L1293,665L1285,658L1272,654ZM1056,654L1044,658L1038,662L1032,669L1028,680L1028,687L1027,688L1028,689L1028,696L1032,707L1039,715L1051,721L1065,722L1077,718L1088,708L1093,696L1093,687L1092,686L1064,686L1063,687L1064,692L1067,691L1083,691L1086,695L1082,704L1074,712L1068,715L1053,715L1043,709L1037,701L1035,693L1035,683L1037,675L1045,665L1053,661L1067,661L1076,665L1082,671L1083,674L1090,674L1090,671L1084,662L1078,658L1066,654ZM380,646L379,647L379,731L384,732L385,731L385,647ZM397,191L388,200L351,244L350,254L409,295L418,296L427,288L462,248L467,240L467,234L459,226L450,221L446,217L444,217L443,215L440,214L410,193L406,191ZM1617,307L1612,282L1610,279L1608,270L1606,268L1603,260L1587,236L1572,221L1547,204L1523,194L1504,190L1497,190L1496,189L1474,189L1473,190L1466,190L1456,192L1433,200L1418,208L1398,222L1375,245L1362,261L1343,290L1340,297L1337,300L1319,331L1308,342L1288,355L1260,364L1247,365L1246,366L1238,366L1237,367L1208,366L1190,361L1174,353L1161,341L1150,322L1149,316L1147,313L1147,308L1144,296L1144,253L1143,252L1135,252L1131,255L1101,306L1093,314L1077,326L1064,334L1062,334L1047,342L1009,355L1005,355L992,359L966,363L965,364L935,366L934,367L890,367L889,366L865,365L864,364L858,364L857,363L836,360L825,357L822,355L819,355L816,353L813,353L810,351L807,351L805,349L793,344L773,330L753,309L736,283L727,264L721,246L719,243L713,223L711,220L711,216L707,202L700,200L697,202L688,217L679,228L642,281L642,291L653,317L670,368L674,388L675,405L658,419L632,435L621,440L619,442L617,442L595,453L583,457L576,461L523,480L509,483L502,486L495,487L472,494L468,494L463,496L433,502L421,503L415,505L379,509L378,510L369,510L368,511L355,511L354,512L341,512L340,513L274,513L273,512L258,512L257,511L228,509L227,508L204,505L165,495L140,485L128,478L126,478L108,466L88,447L80,436L74,424L68,404L69,375L72,366L72,362L76,354L78,346L94,316L94,313L91,309L84,309L77,317L46,362L30,388L14,418L3,447L2,457L1,458L1,466L0,467L0,486L3,501L7,512L20,533L35,548L44,555L63,567L75,572L77,574L103,583L106,585L126,591L131,591L145,595L150,595L175,600L182,600L191,602L203,602L204,603L218,603L219,604L237,604L238,605L286,605L287,604L310,604L311,603L359,600L360,599L382,597L395,594L419,591L424,589L429,589L438,586L459,582L463,580L467,580L488,573L498,571L533,559L567,544L574,542L596,531L629,511L647,497L661,483L672,469L688,443L701,414L704,416L705,419L715,432L736,451L747,458L776,471L811,479L844,481L845,482L910,481L911,480L931,479L971,471L996,463L1026,449L1047,435L1058,426L1074,408L1087,390L1089,385L1093,382L1094,383L1094,391L1099,415L1107,435L1114,446L1129,461L1145,471L1167,479L1172,479L1179,481L1190,481L1191,482L1204,482L1205,481L1217,481L1218,480L1230,479L1246,474L1265,465L1280,454L1289,445L1304,424L1306,424L1322,435L1349,449L1394,466L1409,469L1413,471L1417,471L1421,473L1426,473L1431,475L1437,475L1442,477L1449,477L1456,479L1474,480L1475,481L1515,481L1516,480L1530,479L1552,472L1557,468L1568,453L1598,396L1610,368L1610,365L1612,362L1615,351L1616,338L1617,337ZM1362,323L1375,314L1389,307L1412,299L1422,297L1433,297L1434,296L1455,297L1465,299L1488,308L1508,322L1528,343L1537,356L1541,366L1540,367L1494,366L1493,365L1473,363L1467,361L1461,361L1456,359L1442,357L1438,355L1434,355L1430,353L1413,349L1405,345L1390,340L1388,338L1385,338L1363,326ZM913,168L970,208L979,209L982,208L993,197L1018,169L1022,163L1026,160L1027,161L1027,166L1035,173L1051,183L1088,209L1097,209L1105,202L1138,165L1144,156L1144,148L1133,138L1093,111L1084,106L1078,105L1074,106L1035,149L1032,154L1029,155L1028,154L1028,148L1023,143L969,106L965,105L957,107L919,151L913,159ZM1620,593L1636,589L1680,572L1682,570L1712,557L1722,551L1740,542L1742,542L1787,516L1798,511L1803,507L1850,480L1902,448L1921,435L1934,428L1945,420L1964,409L1978,399L1994,390L2034,364L2042,360L2077,337L2104,322L2112,316L2129,307L2141,299L2143,299L2187,274L2191,273L2193,271L2199,269L2222,257L2265,240L2296,233L2323,233L2349,240L2382,258L2418,286L2480,343L2528,384L2548,399L2573,415L2595,425L2615,431L2628,432L2629,433L2642,433L2665,428L2669,426L2698,401L2723,384L2738,376L2760,369L2787,369L2792,371L2796,371L2814,378L2830,386L2863,407L2998,506L3041,536L3090,568L3137,594L3137,592L3130,583L3125,579L3113,564L3109,561L3096,545L3077,525L2959,391L2900,327L2836,262L2804,234L2784,219L2762,205L2734,193L2714,189L2688,189L2666,194L2645,202L2615,217L2590,232L2574,239L2556,240L2544,236L2533,228L2511,205L2431,111L2402,79L2368,45L2344,25L2328,14L2307,4L2290,0L2273,0L2267,2L2262,2L2252,6L2249,6L2238,12L2236,12L2202,33L2156,70L2101,121L2018,204L1839,390L1776,453L1712,513L1656,562L1622,590Z"/><path fill="var(--lg2,#b9a3d0)" fill-rule="evenodd" d="M2640,452L2607,452L2606,451L2594,450L2572,442L2548,430L2540,424L2529,418L2525,414L2519,411L2503,399L2407,321L2375,299L2354,287L2334,279L2319,276L2297,276L2287,278L2284,280L2281,280L2271,284L2246,298L2228,311L2196,338L2173,359L2087,445L2012,523L1950,584L1893,635L1858,664L1854,666L1842,677L1838,679L1832,685L1836,685L1857,676L1862,675L1882,665L1893,661L1895,659L1936,638L1945,632L1949,631L1950,629L1973,616L1976,613L1994,603L2055,564L2133,511L2159,495L2163,491L2176,484L2179,481L2184,479L2218,458L2249,443L2266,437L2283,433L2294,433L2295,432L2300,433L2301,432L2302,433L2311,433L2333,439L2335,441L2338,441L2340,443L2342,443L2355,450L2408,484L2413,486L2416,489L2453,510L2462,513L2483,523L2505,528L2534,527L2552,521L2568,513L2581,505L2614,479L2640,454Z"/></symbol></svg>
 <header>
 <div class="wrap nav">
-<a href="#" class="brand" aria-label="متن">
-<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 34 L15 13 L22 24 L27 17 L37 34 Z" fill="#6B1E3A"/><path d="M15 13 L19 20 L15 18 L11 20 Z" fill="#C9B6E4"/></svg>
-<div><b>متن</b><small>MATN | MARKETING AGENCY</small></div>
-</a>
+<a href="#" class="logo" aria-label="متن"><svg role="img" aria-label="متن"><use href="#matn-logo"/></svg></a>
 <nav class="links">
 <a href="#about">من نحن</a>
 <a href="#services">خدماتنا</a>
-<a href="#work">أعمالنا</a>
-<a href="#contact">تواصل معنا</a>
+<a href="#process">منهجيتنا</a>
 </nav>
-<a href="#contact" class="btn">ابدأ معنا</a>
+<a href="#contact" class="btn">تواصل معنا</a>
 </div>
 </header>
 <main>
 <section class="hero">
 <div class="wrap">
-<span class="tag">وكالة تسويق سعودية</span>
-<h1>تسويق يرفع <span>مبيعاتك،</span><br>مو بس متابعينك.</h1>
-<p>في متن نبني لعلامتك حضور قوي ونحوّله لمبيعات حقيقية: من الاستراتيجية والمحتوى إلى الإعلانات والمتجر الإلكتروني.</p>
+<span class="label">MATN | MARKETING AGENCY</span>
+<h1>تسويقٌ مدروس،<br>بأساسٍ متين.</h1>
+<p>متن وكالة تسويق سعودية تساعد العلامات التجارية على بناء حضورٍ واضح ومؤثر، من خلال استراتيجيات مدروسة ومحتوى متقن وحملات تُدار بعناية.</p>
 <div class="ctas">
-<a href="#contact" class="btn">احجز استشارة</a>
-<a href="#services" class="btn ghost">شوف خدماتنا</a>
+<a href="#contact" class="btn">تواصل معنا</a>
+<a href="#services" class="btn line">خدماتنا</a>
 </div>
 </div>
-<svg class="mountain" viewBox="0 0 400 260" aria-hidden="true">
-<path d="M0 260 L150 60 L230 170 L290 100 L400 260 Z" fill="#C9B6E4" opacity=".55"/>
-<path d="M60 260 L190 90 L260 190 L310 130 L400 260 Z" fill="#6B1E3A" opacity=".9"/>
-<path d="M190 90 L215 125 L190 115 L168 128 Z" fill="#F7F1E8"/>
+<svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 260V190C180 170 300 60 470 50s300 120 460 110 320-150 510-120V260z" fill="#b9a3d0"/>
+<path d="M0 260V230C200 220 330 120 520 112s310 108 480 100 290-90 440-70V260z" fill="#74152f"/>
 </svg>
 </section>
+<div class="ticker" aria-hidden="true">
+<div class="row">
+<span>الاستراتيجية التسويقية</span><span>إدارة المنصات</span><span>الحملات الإعلانية</span><span>المحتوى والتصوير</span><span>الهوية البصرية</span><span>المتاجر الإلكترونية</span><span>السمعة الرقمية</span><span>تحليل الأداء</span>
+<span>الاستراتيجية التسويقية</span><span>إدارة المنصات</span><span>الحملات الإعلانية</span><span>المحتوى والتصوير</span><span>الهوية البصرية</span><span>المتاجر الإلكترونية</span><span>السمعة الرقمية</span><span>تحليل الأداء</span>
+</div>
+</div>
 <section class="about" id="about">
 <div class="wrap about-grid">
 <div>
-<div class="head"><small>من نحن</small><h2>متن.. الأساس اللي تقوم عليه علامتك</h2></div>
-<p>متن وكالة تسويق سعودية، نشتغل مع المشاريع والعلامات التجارية اللي تبي نمو حقيقي. نؤمن إن التسويق الناجح يُقاس بالمبيعات، عشان كذا كل خطة نسويها تبدأ من هدف واضح وتنتهي بنتيجة تقدر تقيسها.</p>
-<p>ما نكتفي بالتنفيذ، نعيش تجربة العلامة من الداخل ونفهم عميلها، ونبني لها محتوى وإعلانات تخاطبه بلغته.</p>
+<span class="label">ABOUT</span>
+<div class="head" style="margin-bottom:24px"><h2>من نحن</h2></div>
+<p class="big">نؤمن بأن التسويق الناجح يبدأ من <em>فهمٍ عميق</em> للعلامة وجمهورها، ويستمر بالعمل المدروس والمتابعة الدقيقة.</p>
 </div>
-<div class="pillars">
-<div class="pillar"><b>المبيعات أولًا</b><span>كل حملة لها هدف بيعي واضح ونتابعه بالأرقام.</span></div>
-<div class="pillar"><b>فهم عميق للسوق السعودي</b><span>محتوى قريب من الناس ويتكلم لغتهم.</span></div>
-<div class="pillar"><b>شريك مو مجرد مزوّد</b><span>نشتغل كأننا جزء من فريقك.</span></div>
-</div>
-</div>
-</section>
-<section id="services">
-<div class="wrap">
-<div class="head"><small>خدماتنا</small><h2>كل اللي تحتاجه علامتك في مكان واحد</h2></div>
-<div class="services-grid">
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>استراتيجيات رفع المبيعات</h3><p>خطة تسويقية مبنية على أهدافك البيعية وسلوك عملائك.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></div><h3>إدارة حسابات التواصل</h3><p>خطة محتوى، نشر، تفاعل ومتابعة يومية لحساباتك.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg></div><h3>الإعلانات الممولة</h3><p>حملات على سناب، تيك توك، ميتا وقوقل بميزانية مدروسة.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg></div><h3>صناعة المحتوى والتصوير</h3><p>تصوير منتجات، فيديوهات قصيرة، وكتابة محتوى يبيع.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18"/><path d="M3 12h18"/></svg></div><h3>الهوية البصرية</h3><p>شعار، ألوان، خطوط ودليل هوية متكامل لعلامتك.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.5 12h11L21 7H6.5"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></svg></div><h3>المتاجر الإلكترونية</h3><p>تجهيز وإدارة متجرك على سلة وزد وتحسين التحويل.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div><h3>إدارة السمعة والتقييمات</h3><p>متابعة تقييمات قوقل والرد عليها وبناء ثقة العملاء.</p></div>
-<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg></div><h3>التقارير وتحليل الأداء</h3><p>تقارير شهرية واضحة توضح وش صار ووش الخطوة الجاية.</p></div>
+<div class="side">
+<p>نعمل مع المشاريع والعلامات التجارية على اختلاف أحجامها، ونرافقها من التخطيط إلى التنفيذ والقياس، بأسلوبٍ يجمع بين الإبداع والوضوح والالتزام.</p>
+<p>نحرص على الشفافية في كل مرحلة، ونضع مع عملائنا أهدافًا واقعية نعمل عليها معًا، ونطوّر الأداء باستمرار في ضوء النتائج.</p>
+<div class="meaning"><b>معنى الاسم</b><p>متنُ الأرض ما صلب منها وارتفع، ومنه استلهمنا الجبل في شعارنا: أساسٌ ثابت، وتطلّعٌ دائم نحو القمة.</p></div>
 </div>
 </div>
 </section>
-<section class="work" id="work">
+<section class="services" id="services">
 <div class="wrap">
-<div class="head"><small>أعمالنا</small><h2>علامات نفخر نشتغل معها</h2></div>
-<div class="clients">
-<div class="client">
-<span class="label">محمصة قهوة مختصة</span>
-<h3>قريد ون</h3>
-<p>إدارة التسويق والمتجر الإلكتروني لمحمصة قهوة مختصة، من المحتوى إلى الحملات والباقات الموسمية.</p>
-<div class="chips"><span>متجر إلكتروني</span><span>محتوى</span><span>إعلانات</span></div>
-</div>
-<div class="client">
-<span class="label">مطعم بيتزا نابولية</span>
-<h3>ريقالو بيتزيريا</h3>
-<p>إدارة التسويق والإعلانات والتقييمات لمطعم بيتزا نابولية في الرياض.</p>
-<div class="chips"><span>إعلانات ممولة</span><span>سمعة وتقييمات</span><span>سوشال ميديا</span></div>
-</div>
+<span class="label">SERVICES</span>
+<div class="head"><h2>حلول تسويقية متكاملة</h2><p>نصمّم لكل علامة ما يناسب أهدافها ومرحلتها، بعيدًا عن الحلول الجاهزة.</p></div>
+<div class="grid">
+<div class="card feature"><span class="n">01</span><h3>الاستراتيجية التسويقية</h3><p>تحليل السوق والجمهور، وبناء خطة واضحة بقنوات وميزانية مدروسة.</p></div>
+<div class="card"><span class="n">02</span><h3>إدارة منصات التواصل</h3><p>تخطيط المحتوى ونشره، وإدارة التفاعل والمتابعة المستمرة.</p></div>
+<div class="card"><span class="n">03</span><h3>الحملات الإعلانية</h3><p>إعداد الحملات الممولة وإدارتها وتحسينها على المنصات المختلفة.</p></div>
+<div class="card"><span class="n">04</span><h3>صناعة المحتوى والتصوير</h3><p>تصوير احترافي ومحتوى مرئي ومكتوب يعكس هوية العلامة.</p></div>
+<div class="card"><span class="n">05</span><h3>الهوية البصرية</h3><p>تصميم الشعار والألوان والخطوط، ودليل هوية متكامل.</p></div>
+<div class="card"><span class="n">06</span><h3>المتاجر الإلكترونية</h3><p>تجهيز المتاجر وإدارتها، وتحسين تجربة العميل فيها.</p></div>
+<div class="card"><span class="n">07</span><h3>إدارة السمعة الرقمية</h3><p>متابعة التقييمات والتعليقات، والرد عليها بما يعزّز الثقة.</p></div>
+<div class="card"><span class="n">08</span><h3>التقارير وتحليل الأداء</h3><p>تقارير دورية واضحة، مع توصيات للمرحلة القادمة.</p></div>
 </div>
 </div>
 </section>
 <section>
 <div class="wrap">
-<div class="head"><small>طريقة شغلنا</small><h2>من أول لقاء لين تشوف النتيجة</h2></div>
+<span class="label">WHY MATN</span>
+<div class="head"><h2>ما يميّزنا</h2></div>
+<div class="why">
+<div><h3>منهجية واضحة</h3><p>نبدأ بالفهم والتحليل قبل أي تنفيذ، ونعمل وفق خطة محددة الأهداف.</p></div>
+<div><h3>فهمٌ للسوق المحلي</h3><p>معرفة بالسوق السعودي وجمهوره، ومحتوى يخاطبه بلغته.</p></div>
+<div><h3>شراكة وشفافية</h3><p>نعمل امتدادًا لفريقك، ونطلعك على كل مرحلة بوضوح.</p></div>
+</div>
+</div>
+</section>
+<section id="process">
+<div class="wrap">
+<span class="label">HOW WE WORK</span>
+<div class="head"><h2>منهجية العمل</h2></div>
 <div class="steps">
-<div class="step"><h3>نفهمك</h3><p>نجلس معك ونفهم علامتك، عملائك وأهدافك البيعية.</p></div>
-<div class="step"><h3>نخطط</h3><p>نبني استراتيجية واضحة بقنوات وميزانية مدروسة.</p></div>
-<div class="step"><h3>ننفذ</h3><p>محتوى، تصوير، إعلانات وإدارة يومية.</p></div>
-<div class="step"><h3>نقيس ونطوّر</h3><p>نتابع الأرقام ونعدّل لين نوصل للنتيجة.</p></div>
+<div class="step"><h3>الاكتشاف</h3><p>نتعرّف على علامتك وجمهورك وأهدافك.</p></div>
+<div class="step"><h3>التخطيط</h3><p>نضع استراتيجية واضحة بالقنوات والميزانية المناسبة.</p></div>
+<div class="step"><h3>التنفيذ</h3><p>ننتج المحتوى، ونطلق الحملات، وندير المنصات.</p></div>
+<div class="step"><h3>القياس والتطوير</h3><p>نتابع الأداء ونطوّر العمل باستمرار.</p></div>
 </div>
 </div>
 </section>
 <div class="contact" id="contact">
-<h2>جاهز نرفع مبيعاتك؟</h2>
-<p>راسلنا وخلنا نتكلم عن علامتك ووش تحتاج.</p>
-<a href="mailto:info@matn.agency" class="btn">راسلنا الآن</a>
+<div class="wrap">
+<div class="cbox">
+<div>
+<span class="label">LET'S TALK</span>
+<h2 style="margin-top:10px">لنبدأ العمل معًا</h2>
+<p>يسعدنا التعرّف على علامتك ومناقشة احتياجاتها. راسلنا وسنتواصل معك في أقرب وقت.</p>
+</div>
+<div class="act">
+<a href="mailto:info@matn.agency?subject=%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D9%85%D8%AA%D9%86" class="btn">راسلنا</a>
+<a href="https://wa.me/966539006057" class="btn line" target="_blank" rel="noopener">واتساب <span class="en" dir="ltr">+966 53 900 6057</span></a>
 <a href="mailto:info@matn.agency" class="mail">info@matn.agency</a>
 </div>
+</div>
+</div>
+</div>
 </main>
-<footer>© 2026 متن · <span>MATN Marketing Agency</span></footer>
+<footer>
+<div class="wrap foot">
+<a href="#" class="logo" aria-label="متن" style="--lg1:#fbf6ec"><svg role="img" aria-label="متن"><use href="#matn-logo"/></svg></a>
+<span>© 2026 متن · <a class="en" href="mailto:info@matn.agency">info@matn.agency</a></span>
+</div>
+</footer>
 </body>
 </html>
