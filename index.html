@@ -6,276 +6,309 @@
 <title>متن | وكالة تسويق</title>
 <meta name="description" content="متن وكالة تسويق سعودية تقدّم حلولًا تسويقية متكاملة: الاستراتيجية، والمحتوى، والحملات الإعلانية، والهوية البصرية، والمتاجر الإلكترونية.">
 <meta name="theme-color" content="#74152f">
+<meta property="og:title" content="متن | وكالة تسويق">
+<meta property="og:description" content="نبني علامتك على أساسٍ متين.">
+<meta property="og:image" content="images/hero.jpg">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
---burgundy:#74152f;--burgundy-deep:#4a0c1d;--lilac:#b9a3d0;--lilac-soft:#eee7f5;
---cream:#ffffff;--sand:#f6f6f6;--ink:#2a1219;--muted:#6b565c;--line:#ececec;
---ar:"IBM Plex Sans Arabic","Montserrat",Tahoma,sans-serif;
---en:"Montserrat","IBM Plex Sans Arabic",Arial,sans-serif;
+--burgundy:#74152f;--deep:#4a0c1d;--lilac:#b9a3d0;--lilac-soft:#f3eef8;
+--white:#ffffff;--ink:#2a1219;--muted:#6b565c;--line:rgba(42,18,25,.1);--cream:#fbf6ec;
+--glass:rgba(255,255,255,.82);--glass-line:rgba(255,255,255,.6);
+--ar:"Alexandria","Montserrat",Tahoma,sans-serif;--en:"Montserrat","Alexandria",Arial,sans-serif;
+--fs-display:clamp(34px,4.6vw,56px);--fs-h2:clamp(26px,3vw,38px);--fs-h3:18px;--fs-lead:clamp(16px,1.4vw,18px);--fs-body:16px;--fs-small:14px;--fs-label:12px;
+--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px;--s8:128px;
+--gutter:32px;--max:1200px;--r:20px;--panel:460px;
 }
+@media(max-width:900px){:root{--gutter:20px}}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--ar);background:var(--cream);color:var(--ink);font-size:16px;line-height:28px;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--ar);color:var(--ink);font-size:var(--fs-body);line-height:1.85;-webkit-font-smoothing:antialiased;background:#2a1219}
+img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lilac);outline-offset:3px;border-radius:6px}
 .en{font-family:var(--en)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.label{font-family:var(--en);font-size:13px;line-height:20px;font-weight:600;letter-spacing:.2em;color:var(--burgundy);display:block;direction:ltr;text-align:right}
-header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px}
-.logo svg{width:160px;height:38px;display:block}
-footer .logo svg{width:200px;height:47px}
-.links{display:flex;gap:28px;font-size:15px;font-weight:500}
-.links a{color:var(--muted)}
-.links a:hover{color:var(--burgundy)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:6px;background:var(--burgundy);color:var(--cream);font-weight:600;font-size:15px;transition:background .2s}
-.btn:hover{background:var(--burgundy-deep)}
-.btn.line{background:transparent;color:var(--burgundy);border:1.5px solid var(--burgundy)}
-.btn.line:hover{background:var(--burgundy);color:var(--cream)}
-.nav .btn{height:42px;padding:0 18px;font-size:14px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.label{display:block;font-family:var(--en);font-size:var(--fs-label);line-height:1;font-weight:600;letter-spacing:.24em;color:var(--burgundy);direction:ltr;text-align:right;margin-bottom:var(--s2)}
+h1,h2,h3{font-weight:700;letter-spacing:-.005em}
+h2{font-size:var(--fs-h2);line-height:1.4}
+h3{font-size:var(--fs-h3);line-height:1.6;font-weight:600}
+.lead{font-size:var(--fs-lead);line-height:1.9}
+
+/* one tall photo behind the whole site; it pans downward as you scroll */
+.backdrop{position:fixed;inset:0;z-index:-2;overflow:hidden;background:#2a1219}
+.backdrop img{position:absolute;left:50%;top:0;width:max(100vw,calc(100vh * 1.7 * 724 / 2172));height:auto;max-width:none;transform:translate3d(-50%,var(--y,0px),0);will-change:transform}
+.backdrop.static{position:absolute;bottom:0;height:auto}
+@media(min-width:821px){.backdrop img{width:max(100vw,calc(100vh * 1.25 * 1024 / 1536))}}
+.backdrop.static img{width:100%;height:100%;object-fit:cover;transform:none;left:0}
+.scene::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(270deg,rgba(42,18,25,.45) 0%,rgba(42,18,25,.12) 45%,rgba(42,18,25,0) 70%)}
+#process::before{background:linear-gradient(90deg,rgba(42,18,25,.45) 0%,rgba(42,18,25,.12) 45%,rgba(42,18,25,0) 70%)}
+.hero::before{background:linear-gradient(270deg,rgba(42,18,25,.3) 0%,rgba(42,18,25,0) 60%)}
+@media(max-width:820px){.scene::before,#process::before{background:linear-gradient(180deg,rgba(42,18,25,.22),rgba(42,18,25,.08) 60%,rgba(42,18,25,.16))}}
+body{position:relative}
+header{z-index:30}
+main{position:relative;z-index:0}
+
+/* sections */
+.scene{min-height:100vh;display:flex;align-items:center;padding:var(--s8) 0}
+.scene .wrap{width:100%}
+.light{color:var(--white)}
+.light .label{color:var(--white);opacity:.9}
+
+/* glass panel */
+.panel{color:var(--white)}
+.panel .label{color:var(--white);opacity:.9}
+.panel.side{max-width:var(--panel)}
+.panel.end{margin-right:auto}
+.panel .lead{margin-top:var(--s2)}
+.panel .body{margin-top:var(--s2);opacity:.9}
+.panel .body p+p{margin-top:var(--s2)}
+@media(max-width:560px){.scene{padding:var(--s7) 0}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);height:48px;padding:0 var(--s4);border-radius:999px;background:var(--white);color:var(--burgundy);font-size:15px;font-weight:600;border:1.5px solid var(--white);transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn:hover{background:var(--lilac-soft);border-color:var(--lilac-soft)}
+.btn.ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.75)}
+.btn.ghost:hover{background:var(--white);color:var(--burgundy);border-color:var(--white)}
+.btn.solid{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.btn.solid:hover{background:var(--burgundy);border-color:var(--burgundy)}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:30;padding:14px var(--gutter)}
+.nav{max-width:var(--max);margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:60px;gap:var(--s3);color:var(--white)}
+.nav .logo{--lg1:#ffffff;--lg2:#eee7f5}
+.cta{font-size:15px;font-weight:600;color:var(--white);display:inline-flex;align-items:center;gap:var(--s1);padding:8px 0;border-bottom:1px solid rgba(255,255,255,.6);transition:border-color .2s}
+.cta:hover{border-color:var(--white)}
+.logo svg{width:128px;height:30px;display:block;filter:drop-shadow(0 1px 6px rgba(42,18,25,.25))}
+
+.links{display:flex;gap:var(--s4);font-size:15px}
+.links a{color:var(--white);opacity:.85;transition:opacity .2s}
+.links a:hover{opacity:1}
+.nav,.nav a{text-shadow:0 1px 8px rgba(42,18,25,.3)}
 @media(max-width:820px){.links{display:none}}
-.hero{position:relative;overflow:hidden;padding:88px 0 0}
-.hero .wrap{position:relative;z-index:2}
-.hero h1{font-size:clamp(44px,8vw,84px);line-height:1.18;font-weight:700;color:var(--burgundy);margin:18px 0 22px;letter-spacing:-.01em}
-.hero p{font-size:clamp(17px,2.2vw,20px);line-height:1.75;color:var(--muted);max-width:560px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.hills{display:block;width:100%;height:auto;margin-top:56px}
-@media(max-width:600px){.hero{padding-top:56px}.hills{margin-top:40px}}
-.ticker{background:var(--burgundy);color:var(--cream);overflow:hidden;white-space:nowrap;padding:18px 0}
-.ticker .row{display:inline-flex;gap:40px;animation:slide 38s linear infinite;font-size:18px;font-weight:600}
-.ticker .row span{display:inline-flex;align-items:center;gap:40px}
-.ticker .row span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--lilac)}
-@keyframes slide{from{transform:translateX(0)}to{transform:translateX(50%)}}
-@media(prefers-reduced-motion:reduce){.ticker .row{animation:none}}
-section{padding:96px 0}
-@media(max-width:600px){section{padding:72px 0}}
-.head{margin-bottom:48px;max-width:640px}
-.head h2{font-size:clamp(30px,4.4vw,44px);line-height:1.3;font-weight:700;margin-top:10px}
-.head p{color:var(--muted);margin-top:14px;font-size:17px}
-.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
-.about .big{font-size:clamp(22px,2.8vw,28px);line-height:1.7;font-weight:500;color:var(--ink)}
-.about .big em{font-style:normal;color:var(--burgundy);font-weight:700}
-.about .side p{color:var(--muted);font-size:17px;line-height:1.85}
-.about .side p+p{margin-top:16px}
-@media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:32px}}
-.name-band{position:relative;overflow:hidden;background:var(--burgundy);color:var(--cream);padding:104px 0}
-.nb{position:relative;z-index:2}
-.nb-text{max-width:620px;font-size:clamp(26px,3.6vw,40px);line-height:1.6;font-weight:700}
-.nb-text span{color:var(--lilac)}
-.nb-mtn{position:absolute;left:0;bottom:0;width:min(640px,70%);height:auto;z-index:1}
-@media(max-width:820px){.name-band{padding:72px 0 200px}.nb-mtn{width:100%}}
-.services{background:var(--sand)}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.card{background:var(--cream);border-radius:14px;padding:28px 24px 30px;border:1px solid var(--line);transition:border-color .2s,transform .2s}
-.card:hover{border-color:var(--burgundy);transform:translateY(-3px)}
-.card .n{font-family:var(--en);font-weight:600;font-size:14px;color:var(--burgundy);letter-spacing:.1em}
-.card h3{font-size:20px;line-height:32px;font-weight:600;margin:18px 0 8px}
-.card p{font-size:15px;line-height:26px;color:var(--muted)}
-.card{font:inherit;text-align:right;cursor:pointer;color:inherit;width:100%;display:block}
-.card .more{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--burgundy)}
-.card.feature .more{color:var(--lilac)}
-.card.feature{background:var(--burgundy);border-color:var(--burgundy)}
-.card.feature .n{color:var(--lilac)}
-.card.feature h3{color:var(--cream)}
-.card.feature p{color:var(--cream);opacity:.85;font-size:16px}
-@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.grid{grid-template-columns:1fr;gap:12px}.card{padding:22px 22px 24px}.card h3{margin:10px 0 4px}}
-.why{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
-.why div{padding:32px 28px 8px 0;border-left:1px solid var(--line)}
-.why div:last-child{border-left:0}
-.why div:first-child{padding-right:0}
-.why h3{font-size:22px;line-height:34px;font-weight:600;color:var(--burgundy);margin-bottom:10px}
-.why p{color:var(--muted);font-size:16px;padding-left:28px}
-@media(max-width:820px){.why{grid-template-columns:1fr}.why div{border-left:0;border-bottom:1px solid var(--line);padding:26px 0}.why p{padding-left:0}}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
-.step{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:26px 22px}
-.step::before{counter-increment:s;content:"0" counter(s);display:block;font-family:var(--en);font-weight:600;font-size:34px;line-height:1;color:var(--lilac);margin-bottom:22px}
-.step h3{font-size:20px;line-height:32px;font-weight:600;color:var(--burgundy)}
-.step p{font-size:15px;line-height:26px;color:var(--muted);margin-top:6px}
-@media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}}
-.contact{padding:0 0 88px}
-.cbox{background:var(--lilac-soft);border-radius:28px;padding:64px 48px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
-.cbox h2{font-size:clamp(30px,4.6vw,48px);line-height:1.3;font-weight:700;color:var(--burgundy)}
-.cbox p{color:var(--ink);margin-top:14px;font-size:17px}
-.cbox .act{display:flex;flex-direction:column;gap:14px;align-items:stretch}
-.cbox .mail{font-family:var(--en);font-weight:500;font-size:18px;color:var(--burgundy);text-align:center;direction:ltr}
-@media(max-width:820px){.cbox{grid-template-columns:1fr;padding:44px 26px;gap:28px}}
-footer{background:var(--burgundy);padding:44px 0 48px}
-.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;color:var(--cream);font-size:14px}
-.foot .en{direction:ltr}
-.fl{display:inline-flex;align-items:center;gap:14px}
-.ig{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(251,246,236,.4);color:var(--cream);transition:background .2s}
-.ig:hover{background:var(--burgundy-deep)}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+
+/* hero */
+.hero{align-items:flex-start;padding-top:180px}
+.hero-copy{max-width:540px}
+.hero h1{font-size:var(--fs-display);line-height:1.3;margin-bottom:var(--s3)}
+.hero p{font-size:var(--fs-lead);line-height:1.9;opacity:.95}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s5)}
+.scroll{position:absolute;bottom:var(--s5);left:50%;transform:translateX(-50%);font-family:var(--en);font-size:11px;letter-spacing:.3em;color:var(--white);opacity:.75}
+@media(max-width:560px){.hero{padding-top:140px}}
+
+/* name */
+.name p{max-width:520px;font-size:clamp(21px,2.2vw,28px);line-height:1.75;font-weight:500}
+.name{align-items:flex-start;padding-top:180px}
+
+/* services */
+.services .head{max-width:560px;margin-bottom:var(--s5)}
+.services .head p{margin-top:var(--s2);opacity:.95}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2)}
+.card{display:flex;flex-direction:column;text-align:right;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--glass-line);border-radius:var(--r);padding:var(--s4) var(--s3);cursor:pointer;transition:background .25s,transform .25s}
+.card:hover{background:rgba(255,255,255,.95);transform:translateY(-4px)}
+.card .n{font-family:var(--en);font-size:13px;font-weight:600;letter-spacing:.12em;color:var(--burgundy);opacity:.55}
+.card h3{margin:var(--s3) 0 var(--s1)}
+.card p{font-size:var(--fs-small);line-height:1.85;color:var(--muted);flex:1}
+.card .more{margin-top:var(--s3);font-size:var(--fs-small);font-weight:600;color:var(--burgundy)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr;gap:10px}.card{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:var(--s2);padding:18px var(--s3)}.card h3{margin:0;font-size:17px}.card p{display:none}.card .more{margin:0;font-size:0}.card .more::after{content:"←";font-size:18px}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2);margin-top:var(--s2)}
+.why div{background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--glass-line);border-radius:var(--r);padding:var(--s4) var(--s3)}
+.why h3{color:var(--burgundy);margin-bottom:var(--s1)}
+.why p{color:var(--muted);font-size:15px}
+@media(max-width:820px){.why{grid-template-columns:1fr}}
+
+/* steps */
+.steps{list-style:none;counter-reset:s;margin-top:var(--s4)}
+.steps{display:flex;flex-direction:column;gap:10px}
+.steps li{position:relative;padding:var(--s2) var(--s6) var(--s2) var(--s3);background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--glass-line);border-radius:14px;color:var(--ink)}
+.steps li::before{counter-increment:s;content:"0" counter(s);position:absolute;right:var(--s3);top:var(--s2);font-family:var(--en);font-size:15px;font-weight:600;color:var(--burgundy);opacity:.55;line-height:1.9}
+.steps p{color:var(--muted);font-size:15px}
+
+/* contact */
+.contact-list{display:flex;flex-direction:column;gap:10px;margin-top:var(--s4)}
+.contact-list a{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);padding:16px var(--s3);background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--glass-line);color:var(--ink);border-radius:14px;transition:background .2s,border-color .2s}
+.contact-list a:hover{background:var(--white);border-color:var(--lilac)}
+.contact-list b{font-weight:600}
+.contact-list small{font-family:var(--en);font-size:var(--fs-small);color:var(--muted);direction:ltr}
+.contact-list svg{flex:none;color:var(--burgundy)}
+.contact-list .row{display:flex;align-items:center;gap:var(--s2)}
+
+/* footer */
+#contact{flex-direction:column;justify-content:center;padding-bottom:0}
+footer{width:100%;padding:var(--s7) 0 var(--s5);color:var(--white);margin-top:auto}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.3);padding-top:var(--s3);font-size:13px}
+.foot .logo svg{width:110px;height:26px}
+.foot nav{display:flex;gap:var(--s3)}
+.foot a{opacity:.85}.foot a:hover{opacity:1}
+
+/* motion */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
 .reveal.in{opacity:1;transform:none}
-.grid .card:nth-child(2),.steps .step:nth-child(2){transition-delay:.08s}
-.grid .card:nth-child(3),.steps .step:nth-child(3){transition-delay:.16s}
-.grid .card:nth-child(4),.steps .step:nth-child(4){transition-delay:.24s}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-.modal{position:fixed;inset:0;z-index:50;background:rgba(42,18,25,.55);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .25s}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.card:hover{transform:none}}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(42,18,25,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:var(--s3);opacity:0;transition:opacity .25s}
 .modal.on{opacity:1}
 .modal[hidden]{display:none}
-.sheet{position:relative;background:var(--cream);border-radius:28px;padding:40px 30px 32px;width:100%;max-width:460px;transform:translateY(16px);transition:transform .3s ease}
+.sheet{position:relative;background:var(--white);border-radius:var(--r);padding:var(--s5) var(--s4) var(--s4);width:100%;max-width:460px;transform:translateY(12px);transition:transform .3s ease}
 .modal.on .sheet{transform:none}
-.sheet h3{font-size:30px;line-height:1.3;font-weight:700;color:var(--burgundy);margin:8px 0 6px}
-.sheet .sub{color:var(--muted);margin-bottom:20px}
-.sheet .x{position:absolute;top:14px;left:14px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--cream);font-size:24px;line-height:1;color:var(--ink);cursor:pointer}
-.opt{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;margin-top:10px;color:var(--burgundy);transition:border-color .2s,background .2s}
-.opt:hover{border-color:var(--burgundy);background:var(--lilac-soft)}
-.opt b{display:block;color:var(--ink);font-weight:600;line-height:1.4}
-.opt small{display:block;color:var(--muted);font-size:14px;text-align:right}
-#ms-b{list-style:none;margin-top:16px}
-#ms-b li{position:relative;padding:12px 26px 12px 0;border-bottom:1px solid var(--line);color:var(--ink)}
-#ms-b li::before{content:"";position:absolute;right:4px;top:22px;width:8px;height:8px;border-radius:50%;background:var(--lilac)}
-@media(max-width:560px){.modal{align-items:flex-end;padding:0}.sheet{border-radius:28px 28px 0 0;max-width:none;padding-bottom:40px}}
+.sheet h3{font-size:24px;line-height:1.5;font-weight:700;color:var(--burgundy)}
+.sheet .sub{color:var(--muted);margin:var(--s1) 0 var(--s3)}
+.sheet .x{position:absolute;top:var(--s2);left:var(--s2);width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--white);font-size:22px;line-height:1;cursor:pointer}
+.sheet .contact-list{margin-top:0}
+.sheet .contact-list a{background:var(--white)}
+#ms-b{list-style:none;margin-top:var(--s3)}
+#ms-b li{position:relative;padding:12px 22px 12px 0;border-bottom:1px solid var(--line);font-size:15px}
+#ms-b li::before{content:"";position:absolute;right:2px;top:24px;width:6px;height:6px;border-radius:50%;background:var(--lilac)}
+.sheet .btn{width:100%;margin-top:var(--s4)}
+@media(max-width:560px){.modal{align-items:flex-end;padding:0}.sheet{border-radius:var(--r) var(--r) 0 0;max-width:none;padding-bottom:var(--s5)}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="matn-logo" viewBox="0 0 3138 733"><path fill="var(--lg1,#74152f)" fill-rule="evenodd" d="M1559,655L1559,657L1571,678L1571,680L1581,696L1581,720L1582,721L1587,721L1588,720L1588,696L1611,656L1610,655L1604,655L1602,657L1585,688L1582,685L1568,658L1565,655ZM1396,655L1395,656L1395,720L1396,721L1401,721L1403,719L1402,683L1403,682L1403,671L1405,670L1438,718L1441,721L1447,721L1448,720L1448,656L1447,655L1441,655L1441,700L1440,701L1441,705L1439,706L1403,655ZM1445,719L1446,718L1447,719L1446,720ZM1326,655L1326,720L1327,721L1367,721L1368,720L1367,715L1335,715L1333,713L1333,692L1336,690L1338,691L1357,691L1365,689L1364,685L1358,685L1357,684L1356,685L1336,685L1333,683L1333,662L1334,661L1367,661L1368,657L1366,655ZM1181,655L1158,711L1156,721L1162,721L1164,719L1164,716L1168,706L1170,704L1200,704L1203,708L1206,719L1208,721L1213,721L1214,718L1189,655ZM1184,666L1187,668L1190,678L1192,680L1197,694L1196,698L1173,698L1172,697ZM950,655L949,656L949,720L955,721L956,719L956,671L958,670L962,674L991,717L994,720L1000,721L999,719L1000,718L1001,719L1001,655L995,655L994,656L994,690L995,691L994,693L995,694L995,705L994,706L991,705L960,659L956,655ZM953,719L954,718L955,719L954,720ZM912,655L912,720L913,721L918,721L920,719L919,718L919,655ZM840,655L839,657L840,661L858,661L860,664L859,668L860,670L860,686L859,687L860,720L861,721L866,721L867,719L866,718L866,673L867,672L867,662L868,661L886,661L887,660L887,655ZM776,655L775,656L775,720L776,721L815,721L817,719L816,715L783,715L782,714L782,692L784,690L813,690L813,685L812,684L810,685L784,685L782,683L782,662L783,661L815,661L817,658L816,655ZM705,655L704,656L704,719L706,721L711,720L711,695L718,689L743,721L751,721L751,719L746,714L744,710L724,685L724,682L749,657L749,655L741,655L714,683L712,682L711,677L711,656ZM632,655L631,656L631,719L633,721L638,720L638,697L640,694L653,694L657,698L668,719L671,721L676,720L677,719L663,696L663,693L669,690L675,684L677,679L677,670L674,663L669,658L660,655ZM639,662L640,661L659,661L664,663L668,667L670,672L668,681L663,686L658,688L640,688L638,685ZM573,655L570,660L547,720L548,721L554,721L556,719L559,708L562,704L592,704L595,709L598,719L601,721L602,720L605,721L606,719L582,657L580,655ZM577,666L580,670L582,678L587,687L587,690L589,693L588,698L566,698L564,696L572,677L573,672ZM455,655L455,720L456,721L461,721L463,718L462,717L462,696L463,695L462,686L463,685L463,672L464,671L466,673L467,677L477,696L481,701L484,709L486,711L491,711L493,710L493,708L508,681L511,673L514,670L515,671L515,720L516,721L521,721L522,720L522,656L521,655L514,655L511,658L511,660L500,679L500,681L498,683L492,697L489,700L486,698L486,696L464,655ZM253,655L252,659L253,660L253,720L254,721L264,721L265,720L265,679L267,678L273,685L295,718L298,721L310,721L311,720L311,710L310,709L310,698L311,697L310,655L298,655L298,671L297,672L298,682L297,683L297,696L296,697L294,696L266,655ZM177,655L177,665L195,665L196,666L197,721L208,721L209,720L209,667L211,665L229,665L229,656L228,655ZM124,655L102,709L99,720L100,721L110,721L112,720L115,710L118,706L143,706L146,709L151,721L163,721L163,717L156,702L154,694L152,692L152,689L150,687L150,684L146,677L146,674L143,669L139,657L137,655ZM130,671L133,673L134,678L140,692L139,696L122,696L121,695ZM3,655L3,664L2,666L3,667L3,720L4,721L14,721L12,719L13,718L16,719L15,718L15,698L16,697L15,681L17,679L19,680L19,682L24,690L28,700L33,709L36,712L45,711L60,681L63,679L64,680L63,684L64,687L63,690L64,720L65,721L75,721L76,720L76,656L75,655L61,655L42,693L40,695L37,693L18,655ZM73,719L74,718L75,719L74,720ZM1502,654L1494,656L1488,659L1481,665L1477,671L1474,681L1474,694L1476,702L1479,708L1484,714L1497,721L1512,722L1520,720L1526,717L1532,711L1536,704L1536,702L1530,701L1527,706L1520,713L1515,715L1499,715L1497,713L1493,712L1484,702L1481,693L1481,683L1485,672L1493,664L1500,661L1514,661L1523,665L1529,674L1536,674L1536,671L1532,664L1526,659L1520,656L1512,654ZM1263,654L1254,656L1241,665L1237,671L1234,681L1234,695L1239,708L1244,714L1257,721L1270,722L1271,721L1276,721L1283,718L1295,707L1299,696L1299,687L1298,686L1270,686L1269,691L1271,692L1272,691L1280,691L1281,692L1289,691L1291,693L1291,697L1288,704L1281,711L1273,715L1260,715L1251,711L1244,702L1242,697L1241,683L1244,674L1252,665L1260,661L1273,661L1283,665L1290,674L1296,674L1297,673L1293,665L1285,658L1272,654ZM1056,654L1044,658L1038,662L1032,669L1028,680L1028,687L1027,688L1028,689L1028,696L1032,707L1039,715L1051,721L1065,722L1077,718L1088,708L1093,696L1093,687L1092,686L1064,686L1063,687L1064,692L1067,691L1083,691L1086,695L1082,704L1074,712L1068,715L1053,715L1043,709L1037,701L1035,693L1035,683L1037,675L1045,665L1053,661L1067,661L1076,665L1082,671L1083,674L1090,674L1090,671L1084,662L1078,658L1066,654ZM380,646L379,647L379,731L384,732L385,731L385,647ZM397,191L388,200L351,244L350,254L409,295L418,296L427,288L462,248L467,240L467,234L459,226L450,221L446,217L444,217L443,215L440,214L410,193L406,191ZM1617,307L1612,282L1610,279L1608,270L1606,268L1603,260L1587,236L1572,221L1547,204L1523,194L1504,190L1497,190L1496,189L1474,189L1473,190L1466,190L1456,192L1433,200L1418,208L1398,222L1375,245L1362,261L1343,290L1340,297L1337,300L1319,331L1308,342L1288,355L1260,364L1247,365L1246,366L1238,366L1237,367L1208,366L1190,361L1174,353L1161,341L1150,322L1149,316L1147,313L1147,308L1144,296L1144,253L1143,252L1135,252L1131,255L1101,306L1093,314L1077,326L1064,334L1062,334L1047,342L1009,355L1005,355L992,359L966,363L965,364L935,366L934,367L890,367L889,366L865,365L864,364L858,364L857,363L836,360L825,357L822,355L819,355L816,353L813,353L810,351L807,351L805,349L793,344L773,330L753,309L736,283L727,264L721,246L719,243L713,223L711,220L711,216L707,202L700,200L697,202L688,217L679,228L642,281L642,291L653,317L670,368L674,388L675,405L658,419L632,435L621,440L619,442L617,442L595,453L583,457L576,461L523,480L509,483L502,486L495,487L472,494L468,494L463,496L433,502L421,503L415,505L379,509L378,510L369,510L368,511L355,511L354,512L341,512L340,513L274,513L273,512L258,512L257,511L228,509L227,508L204,505L165,495L140,485L128,478L126,478L108,466L88,447L80,436L74,424L68,404L69,375L72,366L72,362L76,354L78,346L94,316L94,313L91,309L84,309L77,317L46,362L30,388L14,418L3,447L2,457L1,458L1,466L0,467L0,486L3,501L7,512L20,533L35,548L44,555L63,567L75,572L77,574L103,583L106,585L126,591L131,591L145,595L150,595L175,600L182,600L191,602L203,602L204,603L218,603L219,604L237,604L238,605L286,605L287,604L310,604L311,603L359,600L360,599L382,597L395,594L419,591L424,589L429,589L438,586L459,582L463,580L467,580L488,573L498,571L533,559L567,544L574,542L596,531L629,511L647,497L661,483L672,469L688,443L701,414L704,416L705,419L715,432L736,451L747,458L776,471L811,479L844,481L845,482L910,481L911,480L931,479L971,471L996,463L1026,449L1047,435L1058,426L1074,408L1087,390L1089,385L1093,382L1094,383L1094,391L1099,415L1107,435L1114,446L1129,461L1145,471L1167,479L1172,479L1179,481L1190,481L1191,482L1204,482L1205,481L1217,481L1218,480L1230,479L1246,474L1265,465L1280,454L1289,445L1304,424L1306,424L1322,435L1349,449L1394,466L1409,469L1413,471L1417,471L1421,473L1426,473L1431,475L1437,475L1442,477L1449,477L1456,479L1474,480L1475,481L1515,481L1516,480L1530,479L1552,472L1557,468L1568,453L1598,396L1610,368L1610,365L1612,362L1615,351L1616,338L1617,337ZM1362,323L1375,314L1389,307L1412,299L1422,297L1433,297L1434,296L1455,297L1465,299L1488,308L1508,322L1528,343L1537,356L1541,366L1540,367L1494,366L1493,365L1473,363L1467,361L1461,361L1456,359L1442,357L1438,355L1434,355L1430,353L1413,349L1405,345L1390,340L1388,338L1385,338L1363,326ZM913,168L970,208L979,209L982,208L993,197L1018,169L1022,163L1026,160L1027,161L1027,166L1035,173L1051,183L1088,209L1097,209L1105,202L1138,165L1144,156L1144,148L1133,138L1093,111L1084,106L1078,105L1074,106L1035,149L1032,154L1029,155L1028,154L1028,148L1023,143L969,106L965,105L957,107L919,151L913,159ZM1620,593L1636,589L1680,572L1682,570L1712,557L1722,551L1740,542L1742,542L1787,516L1798,511L1803,507L1850,480L1902,448L1921,435L1934,428L1945,420L1964,409L1978,399L1994,390L2034,364L2042,360L2077,337L2104,322L2112,316L2129,307L2141,299L2143,299L2187,274L2191,273L2193,271L2199,269L2222,257L2265,240L2296,233L2323,233L2349,240L2382,258L2418,286L2480,343L2528,384L2548,399L2573,415L2595,425L2615,431L2628,432L2629,433L2642,433L2665,428L2669,426L2698,401L2723,384L2738,376L2760,369L2787,369L2792,371L2796,371L2814,378L2830,386L2863,407L2998,506L3041,536L3090,568L3137,594L3137,592L3130,583L3125,579L3113,564L3109,561L3096,545L3077,525L2959,391L2900,327L2836,262L2804,234L2784,219L2762,205L2734,193L2714,189L2688,189L2666,194L2645,202L2615,217L2590,232L2574,239L2556,240L2544,236L2533,228L2511,205L2431,111L2402,79L2368,45L2344,25L2328,14L2307,4L2290,0L2273,0L2267,2L2262,2L2252,6L2249,6L2238,12L2236,12L2202,33L2156,70L2101,121L2018,204L1839,390L1776,453L1712,513L1656,562L1622,590Z"/><path fill="var(--lg2,#b9a3d0)" fill-rule="evenodd" d="M2640,452L2607,452L2606,451L2594,450L2572,442L2548,430L2540,424L2529,418L2525,414L2519,411L2503,399L2407,321L2375,299L2354,287L2334,279L2319,276L2297,276L2287,278L2284,280L2281,280L2271,284L2246,298L2228,311L2196,338L2173,359L2087,445L2012,523L1950,584L1893,635L1858,664L1854,666L1842,677L1838,679L1832,685L1836,685L1857,676L1862,675L1882,665L1893,661L1895,659L1936,638L1945,632L1949,631L1950,629L1973,616L1976,613L1994,603L2055,564L2133,511L2159,495L2163,491L2176,484L2179,481L2184,479L2218,458L2249,443L2266,437L2283,433L2294,433L2295,432L2300,433L2301,432L2302,433L2311,433L2333,439L2335,441L2338,441L2340,443L2342,443L2355,450L2408,484L2413,486L2416,489L2453,510L2462,513L2483,523L2505,528L2534,527L2552,521L2568,513L2581,505L2614,479L2640,454Z"/></symbol></svg>
+
+
+
+<div class="backdrop" aria-hidden="true"><picture><source media="(min-width:821px)" srcset="images/backdrop-wide.jpg"><img src="images/backdrop.jpg" alt="" fetchpriority="high"></picture></div>
+
 <header>
-<div class="wrap nav">
-<a href="#" class="logo" aria-label="متن"><svg role="img" aria-label="متن"><use href="#matn-logo"/></svg></a>
-<nav class="links">
+<div class="nav">
+<a href="#" class="logo" aria-label="متن، الصفحة الرئيسية"><svg role="img" aria-label="متن"><use href="#matn-logo"/></svg></a>
+<nav class="links" aria-label="القائمة">
 <a href="#about">من نحن</a>
 <a href="#services">خدماتنا</a>
 <a href="#process">منهجيتنا</a>
 </nav>
-<a href="#contact" class="btn" data-open="contact">تواصل معنا</a>
+<span aria-hidden="true" style="width:128px"></span>
 </div>
 </header>
+
 <main>
-<section class="hero">
+<section class="scene hero light" data-bg="hero">
 <div class="wrap">
+<div class="hero-copy">
 <span class="label">MATN | MARKETING AGENCY</span>
-<h1>تسويقٌ مدروس<br>بأساسٍ متين!</h1>
+<h1>تسويقٌ مدروس<br>بأساسٍ متين</h1>
 <p>متن وكالة تسويق سعودية تساعد العلامات التجارية على بناء حضورٍ واضح ومؤثر، من خلال استراتيجيات مدروسة ومحتوى متقن وحملات تُدار بعناية.</p>
 <div class="ctas">
 <a href="#contact" class="btn" data-open="contact">تواصل معنا</a>
-<a href="#services" class="btn line">خدماتنا</a>
+<a href="#services" class="btn ghost">خدماتنا</a>
 </div>
 </div>
-<svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
-<path d="M0 260V190C180 170 300 60 470 50s300 120 460 110 320-150 510-120V260z" fill="#b9a3d0"/>
-<path d="M0 260V230C200 220 330 120 520 112s310 108 480 100 290-90 440-70V260z" fill="#74152f"/>
-</svg>
+</div>
+<span class="scroll en" aria-hidden="true">SCROLL</span>
 </section>
-<div class="ticker" aria-hidden="true">
-<div class="row">
-<span>الاستراتيجية التسويقية</span><span>إدارة المنصات</span><span>الحملات الإعلانية</span><span>المحتوى والتصوير</span><span>الهوية البصرية</span><span>المتاجر الإلكترونية</span><span>السمعة الرقمية</span><span>تحليل الأداء</span>
-<span>الاستراتيجية التسويقية</span><span>إدارة المنصات</span><span>الحملات الإعلانية</span><span>المحتوى والتصوير</span><span>الهوية البصرية</span><span>المتاجر الإلكترونية</span><span>السمعة الرقمية</span><span>تحليل الأداء</span>
-</div>
-</div>
-<section class="about" id="about">
-<div class="wrap about-grid">
-<div>
+
+<section class="scene" id="about" data-bg="about">
+<div class="wrap">
+<div class="panel side reveal">
 <span class="label">ABOUT</span>
-<div class="head" style="margin-bottom:24px"><h2>من نحن</h2></div>
-<p class="big">نؤمن بأن التسويق الناجح يبدأ من <em>فهمٍ عميق</em> للعلامة وجمهورها، ويستمر بالعمل المدروس والمتابعة الدقيقة.</p>
-</div>
-<div class="side">
+<h2>من نحن</h2>
+<p class="lead">نؤمن بأن التسويق الناجح يبدأ من فهمٍ عميق للعلامة وجمهورها، ويستمر بالعمل المدروس والمتابعة الدقيقة.</p>
+<div class="body">
 <p>نعمل مع المشاريع والعلامات التجارية على اختلاف أحجامها، ونرافقها من التخطيط إلى التنفيذ والقياس، بأسلوبٍ يجمع بين الإبداع والوضوح والالتزام.</p>
 <p>نحرص على الشفافية في كل مرحلة، ونضع مع عملائنا أهدافًا واقعية نعمل عليها معًا، ونطوّر الأداء باستمرار في ضوء النتائج.</p>
 </div>
 </div>
-</section>
-<section class="name-band reveal" aria-label="معنى الاسم">
-<div class="wrap nb">
-<p class="nb-text"><span>متنُ الأرض</span> ما صلب منها وارتفع.<br>ومنه استلهمنا الجبل في شعارنا: <span>أساسٌ ثابت</span>، وتطلّعٌ دائم نحو <span>القمة</span>.</p>
 </div>
-<svg class="nb-mtn" viewBox="0 0 640 360" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
-<path d="M0 360C70 330 120 250 190 200S300 60 360 40s110 90 170 170 80 110 110 150z" fill="#b9a3d0" opacity=".35"/>
-<path d="M110 360C170 320 220 230 290 170S380 70 430 80s90 100 140 170 50 80 70 110z" fill="#b9a3d0"/>
-<path d="M220 360C270 330 310 270 360 220s90-70 130-40 70 80 100 120 40 40 50 60z" fill="#4a0c1d"/>
-</svg>
 </section>
-<section class="services" id="services">
+
+<section class="scene name light" data-bg="ground" aria-label="معنى الاسم">
+<div class="wrap reveal">
+<span class="label">THE NAME</span>
+<p>متنُ الأرض ما صلب منها وارتفع. ومنه استلهمنا الجبل في شعارنا: أساسٌ ثابت، وتطلّعٌ دائم نحو القمة.</p>
+</div>
+</section>
+
+<section class="scene services" id="services" data-bg="services">
 <div class="wrap">
+<div class="head light reveal">
 <span class="label">SERVICES</span>
-<div class="head"><h2>حلول تسويقية متكاملة</h2><p>نصمّم لكل علامة ما يناسب أهدافها ومرحلتها، بعيدًا عن الحلول الجاهزة.</p></div>
+<h2>حلول تسويقية متكاملة</h2>
+<p>نصمّم لكل علامة ما يناسب أهدافها ومرحلتها، بعيدًا عن الحلول الجاهزة.</p>
+</div>
 <div class="grid">
-<button type="button" class="card feature" data-svc="01"><span class="n">01</span><h3>الاستراتيجية التسويقية</h3><p>تحليل السوق والجمهور، وبناء خطة واضحة بقنوات وميزانية مدروسة.</p><span class="more">التفاصيل ←</span></button>
-<button type="button" class="card" data-svc="02"><span class="n">02</span><h3>إدارة منصات التواصل</h3><p>تخطيط المحتوى ونشره، وإدارة التفاعل والمتابعة المستمرة.</p><span class="more">التفاصيل ←</span></button>
-<button type="button" class="card" data-svc="03"><span class="n">03</span><h3>الحملات الإعلانية</h3><p>إعداد الحملات الممولة وإدارتها وتحسينها على المنصات المختلفة.</p><span class="more">التفاصيل ←</span></button>
-<button type="button" class="card" data-svc="04"><span class="n">04</span><h3>صناعة المحتوى والتصوير</h3><p>تصوير احترافي ومحتوى مرئي ومكتوب يعكس هوية العلامة.</p><span class="more">التفاصيل ←</span></button>
-<button type="button" class="card" data-svc="05"><span class="n">05</span><h3>الهوية البصرية</h3><p>تصميم الشعار والألوان والخطوط، ودليل هوية متكامل.</p><span class="more">التفاصيل ←</span></button>
-<button type="button" class="card" data-svc="06"><span class="n">06</span><h3>المتاجر الإلكترونية</h3><p>تجهيز المتاجر وإدارتها، وتحسين تجربة العميل فيها.</p><span class="more">التفاصيل ←</span></button>
-<button type="button" class="card" data-svc="07"><span class="n">07</span><h3>إدارة السمعة الرقمية</h3><p>متابعة التقييمات والتعليقات، والرد عليها بما يعزّز الثقة.</p><span class="more">التفاصيل ←</span></button>
-<button type="button" class="card" data-svc="08"><span class="n">08</span><h3>التقارير وتحليل الأداء</h3><p>تقارير دورية واضحة، مع توصيات للمرحلة القادمة.</p><span class="more">التفاصيل ←</span></button>
+<button type="button" class="card reveal" data-svc="01"><span class="n">01</span><h3>الاستراتيجية التسويقية</h3><p>تحليل السوق والجمهور، وبناء خطة واضحة بقنوات وميزانية مدروسة.</p><span class="more">التفاصيل</span></button>
+<button type="button" class="card reveal" data-svc="02"><span class="n">02</span><h3>إدارة منصات التواصل</h3><p>تخطيط المحتوى ونشره، وإدارة التفاعل والمتابعة المستمرة.</p><span class="more">التفاصيل</span></button>
+<button type="button" class="card reveal" data-svc="03"><span class="n">03</span><h3>الحملات الإعلانية</h3><p>إعداد الحملات الممولة وإدارتها وتحسينها على المنصات المختلفة.</p><span class="more">التفاصيل</span></button>
+<button type="button" class="card reveal" data-svc="04"><span class="n">04</span><h3>صناعة المحتوى والتصوير</h3><p>تصوير احترافي ومحتوى مرئي ومكتوب يعكس هوية العلامة.</p><span class="more">التفاصيل</span></button>
+<button type="button" class="card reveal" data-svc="05"><span class="n">05</span><h3>الهوية البصرية</h3><p>تصميم الشعار والألوان والخطوط، ودليل هوية متكامل.</p><span class="more">التفاصيل</span></button>
+<button type="button" class="card reveal" data-svc="06"><span class="n">06</span><h3>المتاجر الإلكترونية</h3><p>تجهيز المتاجر وإدارتها، وتحسين تجربة العميل فيها.</p><span class="more">التفاصيل</span></button>
+<button type="button" class="card reveal" data-svc="07"><span class="n">07</span><h3>إدارة السمعة الرقمية</h3><p>متابعة التقييمات والتعليقات، والرد عليها بما يعزّز الثقة.</p><span class="more">التفاصيل</span></button>
+<button type="button" class="card reveal" data-svc="08"><span class="n">08</span><h3>التقارير وتحليل الأداء</h3><p>تقارير دورية واضحة، مع توصيات للمرحلة القادمة.</p><span class="more">التفاصيل</span></button>
 </div>
-</div>
-</section>
-<section>
-<div class="wrap">
-<span class="label">WHY MATN</span>
-<div class="head"><h2>ما يميّزنا</h2></div>
 <div class="why">
-<div><h3>منهجية واضحة</h3><p>نبدأ بالفهم والتحليل قبل أي تنفيذ، ونعمل وفق خطة محددة الأهداف.</p></div>
-<div><h3>فهمٌ للسوق المحلي</h3><p>معرفة بالسوق السعودي وجمهوره، ومحتوى يخاطبه بلغته.</p></div>
-<div><h3>شراكة وشفافية</h3><p>نعمل امتدادًا لفريقك، ونطلعك على كل مرحلة بوضوح.</p></div>
+<div class="reveal"><h3>منهجية واضحة</h3><p>نبدأ بالفهم والتحليل قبل أي تنفيذ، ونعمل وفق خطة محددة الأهداف.</p></div>
+<div class="reveal"><h3>فهمٌ للسوق المحلي</h3><p>معرفة بالسوق السعودي وجمهوره، ومحتوى يخاطبه بلغته.</p></div>
+<div class="reveal"><h3>شراكة وشفافية</h3><p>نعمل امتدادًا لفريقك، ونطلعك على كل مرحلة بوضوح.</p></div>
 </div>
 </div>
 </section>
-<section id="process">
+
+<section class="scene" id="process" data-bg="steps" data-side="left">
 <div class="wrap">
+<div class="panel side end reveal">
 <span class="label">HOW WE WORK</span>
-<div class="head"><h2>منهجية العمل</h2></div>
-<div class="steps">
-<div class="step"><h3>الاكتشاف</h3><p>نتعرّف على علامتك وجمهورك وأهدافك.</p></div>
-<div class="step"><h3>التخطيط</h3><p>نضع استراتيجية واضحة بالقنوات والميزانية المناسبة.</p></div>
-<div class="step"><h3>التنفيذ</h3><p>ننتج المحتوى، ونطلق الحملات، وندير المنصات.</p></div>
-<div class="step"><h3>القياس والتطوير</h3><p>نتابع الأداء ونطوّر العمل باستمرار.</p></div>
+<h2>منهجية العمل</h2>
+<p class="lead" style="opacity:.92">أربع مراحل واضحة، كل خطوة فيها مبنية على ما قبلها.</p>
+<ol class="steps">
+<li><h3>الاكتشاف</h3><p>نتعرّف على علامتك وجمهورك وأهدافك.</p></li>
+<li><h3>التخطيط</h3><p>نضع استراتيجية واضحة بالقنوات والميزانية المناسبة.</p></li>
+<li><h3>التنفيذ</h3><p>ننتج المحتوى، ونطلق الحملات، وندير المنصات.</p></li>
+<li><h3>القياس والتطوير</h3><p>نتابع الأداء ونطوّر العمل باستمرار.</p></li>
+</ol>
 </div>
 </div>
 </section>
-<div class="contact" id="contact">
+
+<section class="scene" id="contact" data-bg="door">
 <div class="wrap">
-<div class="cbox">
-<div>
+<div class="panel side reveal">
 <span class="label">LET'S TALK</span>
-<h2 style="margin-top:10px">لنبدأ العمل معًا</h2>
-<p>يسعدنا التعرّف على علامتك ومناقشة احتياجاتها. راسلنا وسنتواصل معك في أقرب وقت.</p>
-</div>
-<div class="act">
-<a href="mailto:info@matn.agency?subject=%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%85%D8%B9%20%D9%85%D8%AA%D9%86" class="btn">راسلنا</a>
-<a href="https://wa.me/966539006057" class="btn line" target="_blank" rel="noopener">واتساب <span class="en" dir="ltr">+966 53 900 6057</span></a>
-<a href="https://instagram.com/matn.agency" class="btn line" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span class="en" dir="ltr">@MATN.Agency</span></a>
-<a href="mailto:info@matn.agency" class="mail">info@matn.agency</a>
+<h2>لنبدأ العمل معًا</h2>
+<p class="lead">يسعدنا التعرّف على علامتك ومناقشة احتياجاتها. راسلنا وسنتواصل معك في أقرب وقت.</p>
+<div class="contact-list"><a href="https://wa.me/966539006057" target="_blank" rel="noopener"><span class="row"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg><b>واتساب</b></span><small>+966 53 900 6057</small></a><a href="https://instagram.com/matn.agency" target="_blank" rel="noopener"><span class="row"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><b>إنستغرام</b></span><small>@MATN.Agency</small></a><a href="mailto:info@matn.agency"><span class="row"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><b>البريد</b></span><small>info@matn.agency</small></a></div>
 </div>
 </div>
-</div>
-</div>
-</main>
 <footer>
 <div class="wrap foot">
-<a href="#" class="logo" aria-label="متن" style="--lg1:#ffffff"><svg role="img" aria-label="متن"><use href="#matn-logo"/></svg></a>
-<span class="fl"><a class="ig" href="https://instagram.com/matn.agency" target="_blank" rel="noopener" aria-label="إنستغرام متن"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>© 2026 متن · <a class="en" href="mailto:info@matn.agency">info@matn.agency</a></span>
+<a href="#" class="logo" aria-label="متن" style="--lg1:#ffffff;--lg2:#eee7f5"><svg role="img" aria-label="متن"><use href="#matn-logo"/></svg></a>
+<nav aria-label="روابط التذييل"><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#process">منهجيتنا</a></nav>
+<span>© 2026 متن · <a class="en" href="mailto:info@matn.agency">info@matn.agency</a></span>
 </div>
 </footer>
+</section>
+</main>
+
+
+
 <div class="modal" id="m-contact" role="dialog" aria-modal="true" aria-labelledby="mc-t" hidden>
 <div class="sheet">
 <button type="button" class="x" data-close aria-label="إغلاق">×</button>
 <span class="label">LET'S TALK</span>
 <h3 id="mc-t">تواصل معنا</h3>
 <p class="sub">اختر الطريقة الأنسب لك، ويسعدنا الرد عليك.</p>
-<a class="opt" href="https://wa.me/966539006057" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg><span><b>واتساب</b><small class="en" dir="ltr">+966 53 900 6057</small></span></a>
-<a class="opt" href="https://instagram.com/matn.agency" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span><b>إنستغرام</b><small class="en" dir="ltr">@MATN.Agency</small></span></a>
-<a class="opt" href="mailto:info@matn.agency"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><span><b>البريد الإلكتروني</b><small class="en" dir="ltr">info@matn.agency</small></span></a>
+<div class="contact-list"><a href="https://wa.me/966539006057" target="_blank" rel="noopener"><span class="row"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z"/></svg><b>واتساب</b></span><small>+966 53 900 6057</small></a><a href="https://instagram.com/matn.agency" target="_blank" rel="noopener"><span class="row"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><b>إنستغرام</b></span><small>@MATN.Agency</small></a><a href="mailto:info@matn.agency"><span class="row"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><b>البريد</b></span><small>info@matn.agency</small></a></div>
 </div>
 </div>
+
 <div class="modal" id="m-svc" role="dialog" aria-modal="true" aria-labelledby="ms-t" hidden>
 <div class="sheet">
 <button type="button" class="x" data-close aria-label="إغلاق">×</button>
 <span class="label" id="ms-n"></span>
 <h3 id="ms-t"></h3>
 <ul id="ms-b"></ul>
-<a href="#contact" class="btn" data-open="contact" style="margin-top:22px;width:100%">اطلب هذه الخدمة</a>
+<a href="#contact" class="btn" data-open="contact">اطلب هذه الخدمة</a>
 </div>
 </div>
+
 <script>
 (function(){
 var S={"01":{"t":"الاستراتيجية التسويقية","b":["دراسة السوق والمنافسين وتحليل الجمهور المستهدف.","تحديد الأهداف والرسائل الأساسية للعلامة.","اختيار القنوات المناسبة وتوزيع الميزانية.","خطة تنفيذية واضحة بجدول زمني."]},"02":{"t":"إدارة منصات التواصل","b":["خطة محتوى شهرية متوافقة مع هوية العلامة.","جدولة النشر وإدارة الحسابات يوميًا.","الرد على الرسائل والتعليقات ومتابعة التفاعل.","تقرير شهري بأداء المنصات."]},"03":{"t":"الحملات الإعلانية","b":["إعداد الحملات على سناب شات وتيك توك وميتا وقوقل.","استهداف دقيق للجمهور المناسب.","متابعة يومية وتحسين مستمر للأداء.","تقارير توضح النتائج وكفاءة الإنفاق."]},"04":{"t":"صناعة المحتوى والتصوير","b":["تصوير احترافي للمنتجات والمكان.","فيديوهات قصيرة مناسبة للمنصات.","كتابة محتوى إبداعي يعكس شخصية العلامة.","تصاميم متسقة مع الهوية البصرية."]},"05":{"t":"الهوية البصرية","b":["تصميم الشعار ونسخه المختلفة.","اختيار الألوان والخطوط المناسبة.","دليل هوية متكامل لاستخدام العلامة.","تطبيقات الهوية على المطبوعات والمنصات."]},"06":{"t":"المتاجر الإلكترونية","b":["تجهيز المتجر على سلة أو زد.","تنظيم المنتجات وصفحاتها بشكل احترافي.","تحسين تجربة العميل ورحلة الشراء.","ربط المتجر بالحملات وأدوات القياس."]},"07":{"t":"إدارة السمعة الرقمية","b":["متابعة التقييمات على قوقل والمنصات.","الرد الاحترافي على التقييمات والتعليقات.","تعزيز حضور العلامة في نتائج البحث المحلية.","رصد آراء العملاء وتحويلها إلى توصيات."]},"08":{"t":"التقارير وتحليل الأداء","b":["تقارير دورية بلغة واضحة.","قراءة الأرقام وربطها بالأهداف.","مقارنة الأداء بين الفترات.","توصيات عملية للمرحلة القادمة."]}};
@@ -284,12 +317,20 @@ function open(id){var m=document.getElementById(id);document.querySelectorAll('.
 function close(){document.querySelectorAll('.modal').forEach(function(x){x.classList.remove('on');x.hidden=true});document.body.style.overflow='';if(last)last.focus();}
 document.addEventListener('click',function(e){
 var o=e.target.closest('[data-open]');if(o){e.preventDefault();last=o;open('m-'+o.getAttribute('data-open'));return;}
-var c=e.target.closest('[data-svc]');if(c){last=c;var k=c.getAttribute('data-svc'),d=S[k];document.getElementById('ms-n').textContent='SERVICE '+k;document.getElementById('ms-t').textContent=d.t;var ul=document.getElementById('ms-b');ul.innerHTML='';d.b.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li)});open('m-svc');return;}
+var c=e.target.closest('[data-svc]');if(c){last=c;var k=c.getAttribute('data-svc'),d=S[k];document.getElementById('ms-n').textContent='SERVICE '+k;document.getElementById('ms-t').textContent=d.t;var ul=document.getElementById('ms-b');ul.textContent='';d.b.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li)});open('m-svc');return;}
 if(e.target.closest('[data-close]')||e.target.classList.contains('modal'))close();
 });
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12}):null;
-document.querySelectorAll('.reveal,.card,.step,.why>div,.head').forEach(function(el){el.classList.add('reveal');if(io)io.observe(el);else el.classList.add('in');});
+var bd=document.querySelector('.backdrop'),bi=bd.querySelector('img'),ticking=false;
+function pan(){ticking=false;var doc=document.documentElement,max=doc.scrollHeight-window.innerHeight;
+ if(max<120){bd.classList.add('static');return;} bd.classList.remove('static');
+ var p=Math.min(1,Math.max(0,window.scrollY/max)),range=bi.offsetHeight-window.innerHeight;
+ bi.style.setProperty('--y',(-p*Math.max(0,range))+'px');}
+function req(){if(!ticking){ticking=true;requestAnimationFrame(pan)}}
+window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);bi.addEventListener('load',req);req();
+var els=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});els.forEach(function(el){io.observe(el)});}
+else els.forEach(function(el){el.classList.add('in')});
 })();
 </script>
 </body>
