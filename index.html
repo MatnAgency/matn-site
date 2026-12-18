@@ -142,10 +142,12 @@ header{position:fixed;top:0;left:0;right:0;z-index:30;padding:14px var(--gutter)
 
 /* footer */
 #contact{flex-direction:column;justify-content:center;padding-bottom:0}
-footer{width:100%;padding:var(--s7) 0 var(--s5);color:var(--white);margin-top:auto}
+footer{width:100%;padding:var(--s7) 0 var(--s4);color:var(--white);margin-top:auto;position:relative;isolation:isolate}
+footer::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(42,18,25,0),rgba(42,18,25,.55) 55%,rgba(42,18,25,.7))}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.3);padding-top:var(--s3);font-size:13px}
 .foot .logo svg{width:110px;height:26px}
-.foot nav{display:flex;gap:var(--s3)}
+.foot nav{display:flex;gap:var(--s4)}
+.foot nav a,.foot span{white-space:nowrap;text-shadow:none}
 .foot a{opacity:.85}.foot a:hover{opacity:1}
 
 /* motion */
